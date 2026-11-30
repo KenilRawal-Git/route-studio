@@ -12,14 +12,7 @@
   "FO": "Fridays only",
   "MOTUTH": "Mondays, Tuesdays and Thursdays only",
   "WEFR": "Wednesdays and Fridays only",
-  "WO": "Wednesdays only",
-  "THFR": "Thursdays and Fridays only",
-  "MOTUWETH": "Mondays, Tuesdays, Wednesdays and Thursdays only",
-  "MOFR": "Mondays and Fridays only",
-  "TUWETH": "Tuesdays, Wednesdays and Thursdays only",
-  "MOTUWE": "Mondays, Tuesdays and Wednesdays only",
-  "TUFR": "Tuesdays and Fridays only",
-  "MOWE": "Mondays and Wednesdays only"
+  "WO": "Wednesdays only"
  },
  "groups": [
   {
@@ -35,8 +28,7 @@
    "days": [
     "MF",
     "SA"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "east_anglia-14",
@@ -50,8 +42,7 @@
    "days": [
     "MF",
     "SA"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "east_anglia-23",
@@ -64,8 +55,7 @@
    "journeys": 6,
    "days": [
     "MF"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "east_anglia-24",
@@ -80,8 +70,7 @@
     "MF",
     "SA",
     "SU"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "east_anglia-25",
@@ -96,8 +85,7 @@
     "MF",
     "SA",
     "SU"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "east_anglia-26",
@@ -112,8 +100,7 @@
    "days": [
     "MF",
     "SA"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "east_anglia-70",
@@ -128,8 +115,7 @@
    "days": [
     "MF",
     "SA"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "east_anglia-72",
@@ -142,8 +128,7 @@
    "journeys": 2,
    "days": [
     "MF"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "east_anglia-73",
@@ -157,8 +142,7 @@
    "journeys": 7,
    "days": [
     "MF"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "east_anglia-74",
@@ -173,8 +157,7 @@
    "days": [
     "MF",
     "SA"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "east_anglia-75",
@@ -189,8 +172,7 @@
    "days": [
     "MF",
     "SA"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "east_anglia-81",
@@ -204,8 +186,7 @@
    "days": [
     "MF",
     "SA"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "east_anglia-82",
@@ -222,8 +203,7 @@
     "MF",
     "SA",
     "SU"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "east_anglia-83",
@@ -236,8 +216,7 @@
    "journeys": 3,
    "days": [
     "MF"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "east_anglia-84",
@@ -250,8 +229,7 @@
    "journeys": 5,
    "days": [
     "MF"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "east_anglia-100",
@@ -266,8 +244,7 @@
     "MF",
     "SA",
     "SU"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "east_anglia-371",
@@ -280,8 +257,7 @@
    "journeys": 2,
    "days": [
     "MF"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "east_anglia-482",
@@ -295,8 +271,7 @@
    "days": [
     "MF",
     "SA"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "east_anglia-B3",
@@ -309,8 +284,7 @@
    "journeys": 2,
    "days": [
     "MF"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "east_anglia-B7",
@@ -323,8 +297,7 @@
    "journeys": 2,
    "days": [
     "MF"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "east_anglia-O1",
@@ -337,8 +310,7 @@
    "journeys": 3,
    "days": [
     "MF"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "east_anglia-O2",
@@ -351,8 +323,7 @@
    "journeys": 3,
    "days": [
     "MF"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "east_anglia-O3",
@@ -365,8 +336,7 @@
    "journeys": 3,
    "days": [
     "MF"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "east_anglia-O5",
@@ -379,8 +349,7 @@
    "journeys": 3,
    "days": [
     "MF"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "east_anglia-O7",
@@ -393,8 +362,7 @@
    "journeys": 3,
    "days": [
     "MF"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "east_anglia-O11",
@@ -407,8 +375,7 @@
    "journeys": 3,
    "days": [
     "MF"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "east_anglia-O12",
@@ -421,8 +388,7 @@
    "journeys": 3,
    "days": [
     "MF"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "east_anglia-PR2",
@@ -437,8 +403,7 @@
     "MF",
     "SA",
     "SU"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "east_anglia-PR3",
@@ -453,8 +418,7 @@
     "MF",
     "SA",
     "SU"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-1",
@@ -469,8 +433,7 @@
     "MF",
     "SA",
     "SU"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-2",
@@ -485,8 +448,7 @@
     "MF",
     "SA",
     "SU"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-3",
@@ -499,8 +461,7 @@
    "journeys": 2,
    "days": [
     "SA"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-4",
@@ -515,8 +476,7 @@
     "MF",
     "SA",
     "SU"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-5",
@@ -531,8 +491,7 @@
     "MF",
     "SA",
     "SU"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-7",
@@ -547,8 +506,7 @@
    "days": [
     "MF",
     "SA"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-8",
@@ -563,8 +521,7 @@
    "days": [
     "MF",
     "SA"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-10",
@@ -579,8 +536,7 @@
    "days": [
     "MF",
     "SA"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-13",
@@ -597,8 +553,7 @@
    "days": [
     "MF",
     "SA"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-14",
@@ -611,8 +566,7 @@
    "journeys": 4,
    "days": [
     "MF"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-15",
@@ -627,8 +581,7 @@
    "days": [
     "MF",
     "SA"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-16",
@@ -644,8 +597,7 @@
     "MF",
     "SA",
     "SU"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-18",
@@ -661,8 +613,7 @@
     "MF",
     "SA",
     "SU"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-19",
@@ -676,8 +627,7 @@
    "journeys": 8,
    "days": [
     "MF"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-20",
@@ -692,8 +642,7 @@
     "MF",
     "SA",
     "SU"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-21",
@@ -707,8 +656,7 @@
    "days": [
     "MF",
     "SA"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-22",
@@ -724,8 +672,7 @@
     "MF",
     "SA",
     "SU"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-23",
@@ -740,8 +687,7 @@
     "MF",
     "SA",
     "SU"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-24",
@@ -755,8 +701,7 @@
    "days": [
     "MF",
     "SA"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-25",
@@ -772,8 +717,7 @@
    "days": [
     "MF",
     "SA"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-26",
@@ -787,8 +731,7 @@
    "days": [
     "MF",
     "SU"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-27",
@@ -801,8 +744,7 @@
    "journeys": 20,
    "days": [
     "MF"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-28",
@@ -816,8 +758,7 @@
    "days": [
     "MF",
     "SU"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-30",
@@ -831,8 +772,7 @@
    "days": [
     "MF",
     "SA"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-31",
@@ -846,8 +786,7 @@
    "days": [
     "MF",
     "SA"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-32",
@@ -861,8 +800,7 @@
    "journeys": 6,
    "days": [
     "MF"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-33",
@@ -876,8 +814,7 @@
    "journeys": 12,
    "days": [
     "MF"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-34",
@@ -891,8 +828,7 @@
    "days": [
     "MF",
     "SA"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-35",
@@ -908,8 +844,7 @@
    "days": [
     "MF",
     "SA"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-36",
@@ -925,8 +860,7 @@
    "days": [
     "MF",
     "SA"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-37",
@@ -941,8 +875,7 @@
    "days": [
     "MF",
     "SA"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-38",
@@ -957,8 +890,7 @@
    "days": [
     "MF",
     "SA"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-46",
@@ -971,8 +903,7 @@
    "journeys": 4,
    "days": [
     "MF"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-60",
@@ -986,8 +917,7 @@
    "days": [
     "MF",
     "SA"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-64",
@@ -1000,8 +930,7 @@
    "journeys": 11,
    "days": [
     "MF"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-242",
@@ -1014,8 +943,7 @@
    "journeys": 12,
    "days": [
     "SU"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-251",
@@ -1028,8 +956,7 @@
    "journeys": 16,
    "days": [
     "SU"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-306",
@@ -1042,8 +969,7 @@
    "journeys": 2,
    "days": [
     "MF"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-331",
@@ -1056,8 +982,7 @@
    "journeys": 2,
    "days": [
     "MF"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-332",
@@ -1070,8 +995,7 @@
    "journeys": 2,
    "days": [
     "MF"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-333",
@@ -1086,8 +1010,7 @@
     "MF",
     "SA",
     "SU"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-375",
@@ -1101,8 +1024,7 @@
    "days": [
     "MF",
     "SA"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-397",
@@ -1115,8 +1037,7 @@
    "journeys": 2,
    "days": [
     "MF"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-407",
@@ -1129,23 +1050,7 @@
    "journeys": 28,
    "days": [
     "SU"
-   ],
-   "operator": "Central Connect"
-  },
-  {
-   "id": "south_east-701",
-   "region": "South East",
-   "routes": [
-    "701"
-   ],
-   "name": "Sandon > Chelmsford City Centre",
-   "file": "south_east-701.csv",
-   "journeys": 119,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-836",
@@ -1158,8 +1063,7 @@
    "journeys": 2,
    "days": [
     "MF"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-A1",
@@ -1172,8 +1076,7 @@
    "journeys": 16,
    "days": [
     "MF"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-A2",
@@ -1186,8 +1089,7 @@
    "journeys": 6,
    "days": [
     "MF"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-A3",
@@ -1200,8 +1102,7 @@
    "journeys": 14,
    "days": [
     "MF"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-H1",
@@ -1215,8 +1116,7 @@
    "days": [
     "MF",
     "SA"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-H2",
@@ -1231,8 +1131,7 @@
     "MF",
     "SA",
     "SU"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-H3",
@@ -1246,8 +1145,7 @@
    "days": [
     "MF",
     "SA"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-H4",
@@ -1262,8 +1160,7 @@
     "MF",
     "SA",
     "SU"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-H5",
@@ -1276,8 +1173,7 @@
    "journeys": 6,
    "days": [
     "MF"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-H6",
@@ -1292,8 +1188,7 @@
     "MF",
     "SA",
     "SU"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-HL1",
@@ -1308,8 +1203,7 @@
     "MF",
     "SA",
     "SU"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-SB6",
@@ -1323,8 +1217,7 @@
    "days": [
     "MF",
     "SA"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "south_east-SB11",
@@ -1337,8 +1230,7 @@
    "journeys": 7,
    "days": [
     "MF"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "east_midlands-20",
@@ -1351,8 +1243,7 @@
    "journeys": 17,
    "days": [
     "SU"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "east_midlands-21",
@@ -1365,8 +1256,7 @@
    "journeys": 9,
    "days": [
     "SU"
-   ],
-   "operator": "Central Connect"
+   ]
   },
   {
    "id": "east_midlands-ND",
@@ -1381,2025 +1271,13 @@
     "MF",
     "SA",
     "SU"
-   ],
-   "operator": "Central Connect"
-  },
-  {
-   "id": "konectbus-east_anglia-2",
-   "region": "East Anglia",
-   "routes": [
-    "2",
-    "2A"
-   ],
-   "name": "Eaton > Thorpe St Andrew > Salhouse > Potter Heigham",
-   "file": "konectbus-east_anglia-2.csv",
-   "journeys": 96,
-   "days": [
-    "MF",
-    "SA",
-    "SU"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-3",
-   "region": "East Anglia",
-   "routes": [
-    "3",
-    "3B",
-    "3C"
-   ],
-   "name": "Watton > Shipdham > Toftwood",
-   "file": "konectbus-east_anglia-3.csv",
-   "journeys": 73,
-   "days": [
-    "MF",
-    "SA",
-    "SU"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-4",
-   "region": "East Anglia",
-   "routes": [
-    "4",
-    "4A"
-   ],
-   "name": "Norwich City Centre > Norfolk & Norwich University Hospital > East Tuddenham > Scarning",
-   "file": "konectbus-east_anglia-4.csv",
-   "journeys": 71,
-   "days": [
-    "MF",
-    "SA",
-    "SU"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-5",
-   "region": "East Anglia",
-   "routes": [
-    "5"
-   ],
-   "name": "Norwich City Centre > Heartsease > New Rackheath > Rackheath",
-   "file": "konectbus-east_anglia-5.csv",
-   "journeys": 133,
-   "days": [
-    "MF",
-    "SA",
-    "SU"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-6",
-   "region": "East Anglia",
-   "routes": [
-    "6"
-   ],
-   "name": "Norwich City Centre > Cringleford > Wicklewood > Watton",
-   "file": "konectbus-east_anglia-6.csv",
-   "journeys": 58,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-8",
-   "region": "East Anglia",
-   "routes": [
-    "8",
-    "8A",
-    "8C"
-   ],
-   "name": "Norwich > Eckling Grange > Toftwood",
-   "file": "konectbus-east_anglia-8.csv",
-   "journeys": 142,
-   "days": [
-    "MF",
-    "SA",
-    "SU"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-10",
-   "region": "East Anglia",
-   "routes": [
-    "10",
-    "10A"
-   ],
-   "name": "Norwich City Centre > Sprowston > Stalham > Catfield",
-   "file": "konectbus-east_anglia-10.csv",
-   "journeys": 74,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-11",
-   "region": "East Anglia",
-   "routes": [
-    "11",
-    "11A"
-   ],
-   "name": "Scarning > Shipdham > Necton > Swaffham",
-   "file": "konectbus-east_anglia-11.csv",
-   "journeys": 74,
-   "days": [
-    "MF",
-    "SA",
-    "SU"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-12",
-   "region": "East Anglia",
-   "routes": [
-    "12"
-   ],
-   "name": "Dereham",
-   "file": "konectbus-east_anglia-12.csv",
-   "journeys": 13,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-13",
-   "region": "East Anglia",
-   "routes": [
-    "13",
-    "13S"
-   ],
-   "name": "Dereham > Swanton Morley",
-   "file": "konectbus-east_anglia-13.csv",
-   "journeys": 78,
-   "days": [
-    "MF",
-    "SA",
-    "SU"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-17",
-   "region": "East Anglia",
-   "routes": [
-    "17"
-   ],
-   "name": "West Bradenham > Woodrising > Garvestone > Dereham",
-   "file": "konectbus-east_anglia-17.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-18",
-   "region": "East Anglia",
-   "routes": [
-    "18"
-   ],
-   "name": "Dereham > Foxley > Guist",
-   "file": "konectbus-east_anglia-18.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-19",
-   "region": "East Anglia",
-   "routes": [
-    "19"
-   ],
-   "name": "Aylsham > Reepham > Lyng > Dereham",
-   "file": "konectbus-east_anglia-19.csv",
-   "journeys": 4,
-   "days": [
-    "MF"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-20",
-   "region": "East Anglia",
-   "routes": [
-    "20"
-   ],
-   "name": "Swaffham > Little Dunham > Beeston > Dereham",
-   "file": "konectbus-east_anglia-20.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-21",
-   "region": "East Anglia",
-   "routes": [
-    "21",
-    "21A"
-   ],
-   "name": "Dereham > Beetley > Guist > Fakenham",
-   "file": "konectbus-east_anglia-21.csv",
-   "journeys": 32,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-22",
-   "region": "East Anglia",
-   "routes": [
-    "22"
-   ],
-   "name": "Dereham > Beetley > Colkirk > Fakenham",
-   "file": "konectbus-east_anglia-22.csv",
-   "journeys": 14,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-30",
-   "region": "East Anglia",
-   "routes": [
-    "30A"
-   ],
-   "name": "Norwich City Centre > Norwich > Drayton > Thorpe Marriott",
-   "file": "konectbus-east_anglia-30.csv",
-   "journeys": 9,
-   "days": [
-    "MF"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-34",
-   "region": "East Anglia",
-   "routes": [
-    "34"
-   ],
-   "name": "Norwich City Centre > Norwich > Easton > Easton College",
-   "file": "konectbus-east_anglia-34.csv",
-   "journeys": 12,
-   "days": [
-    "MF"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-50",
-   "region": "East Anglia",
-   "routes": [
-    "50"
-   ],
-   "name": "Norwich > Norwich City Centre",
-   "file": "konectbus-east_anglia-50.csv",
-   "journeys": 70,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-60",
-   "region": "East Anglia",
-   "routes": [
-    "60"
-   ],
-   "name": "Norwich City Centre > Norfolk & Norwich University Hospital > Rockland St Peter > Watton",
-   "file": "konectbus-east_anglia-60.csv",
-   "journeys": 4,
-   "days": [
-    "MF"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-61",
-   "region": "East Anglia",
-   "routes": [
-    "61"
-   ],
-   "name": "Watton > Caston > East Wretham > Thetford",
-   "file": "konectbus-east_anglia-61.csv",
-   "journeys": 9,
-   "days": [
-    "MF"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-62",
-   "region": "East Anglia",
-   "routes": [
-    "62"
-   ],
-   "name": "Watton > Caston > Great Ellingham > Attleborough",
-   "file": "konectbus-east_anglia-62.csv",
-   "journeys": 42,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-64",
-   "region": "East Anglia",
-   "routes": [
-    "64"
-   ],
-   "name": "Norwich City Centre > Stoke Holy Cross > Hempnall > Wacton",
-   "file": "konectbus-east_anglia-64.csv",
-   "journeys": 26,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-65",
-   "region": "East Anglia",
-   "routes": [
-    "65"
-   ],
-   "name": "Norwich City Centre > Kirby Bedon > Rockland St Mary > Surlingham",
-   "file": "konectbus-east_anglia-65.csv",
-   "journeys": 38,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-67",
-   "region": "East Anglia",
-   "routes": [
-    "67"
-   ],
-   "name": "Swaffham > Marham > Crimplesham > Downham Market",
-   "file": "konectbus-east_anglia-67.csv",
-   "journeys": 28,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-68",
-   "region": "East Anglia",
-   "routes": [
-    "68"
-   ],
-   "name": "Dereham > Scarning > Necton > Swaffham",
-   "file": "konectbus-east_anglia-68.csv",
-   "journeys": 6,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-512",
-   "region": "East Anglia",
-   "routes": [
-    "512"
-   ],
-   "name": "Hellesdon > Norwich > University of East Anglia > Norfolk & Norwich University Hospital",
-   "file": "konectbus-east_anglia-512.csv",
-   "journeys": 29,
-   "days": [
-    "MF"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-850",
-   "region": "East Anglia",
-   "routes": [
-    "850"
-   ],
-   "name": "Little Fransham > Holme Hale > South Pickenham > Swaffham",
-   "file": "konectbus-east_anglia-850.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-851",
-   "region": "East Anglia",
-   "routes": [
-    "851"
-   ],
-   "name": "Watton > Ashill > Little Dunham > Litcham",
-   "file": "konectbus-east_anglia-851.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-852",
-   "region": "East Anglia",
-   "routes": [
-    "852"
-   ],
-   "name": "Rougham > West Lexham > Mileham > Litcham",
-   "file": "konectbus-east_anglia-852.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-853",
-   "region": "East Anglia",
-   "routes": [
-    "853"
-   ],
-   "name": "Old Catton > Frettenham > Spixworth > Hoveton",
-   "file": "konectbus-east_anglia-853.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-855",
-   "region": "East Anglia",
-   "routes": [
-    "855"
-   ],
-   "name": "Salhouse > Sprowston > Hoveton",
-   "file": "konectbus-east_anglia-855.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-856",
-   "region": "East Anglia",
-   "routes": [
-    "856"
-   ],
-   "name": "Cringleford > Little Melton > Hethersett (village)",
-   "file": "konectbus-east_anglia-856.csv",
-   "journeys": 3,
-   "days": [
-    "MF"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-857",
-   "region": "East Anglia",
-   "routes": [
-    "857"
-   ],
-   "name": "Norwich City Centre > Norwich > Cringleford > Hethersett (village)",
-   "file": "konectbus-east_anglia-857.csv",
-   "journeys": 3,
-   "days": [
-    "MF"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-884",
-   "region": "East Anglia",
-   "routes": [
-    "884"
-   ],
-   "name": "Honingham > East Tuddenham > Yaxham > Dereham",
-   "file": "konectbus-east_anglia-884.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-887",
-   "region": "East Anglia",
-   "routes": [
-    "887"
-   ],
-   "name": "Garvestone > Yaxham > Dereham",
-   "file": "konectbus-east_anglia-887.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-888",
-   "region": "East Anglia",
-   "routes": [
-    "888"
-   ],
-   "name": "Toftwood > Dereham",
-   "file": "konectbus-east_anglia-888.csv",
-   "journeys": 1,
-   "days": [
-    "MF"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-B2",
-   "region": "East Anglia",
-   "routes": [
-    "B2"
-   ],
-   "name": "Soham > Fordham > Exning > Bury St Edmunds",
-   "file": "konectbus-east_anglia-B2.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-B4",
-   "region": "East Anglia",
-   "routes": [
-    "B4"
-   ],
-   "name": "Mundford > Euston > Ixworth > Bury St Edmunds",
-   "file": "konectbus-east_anglia-B4.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "konectbus-east_anglia-B6",
-   "region": "East Anglia",
-   "routes": [
-    "B6"
-   ],
-   "name": "Lakenheath > Eriswell > Red Lodge > Bury St Edmunds",
-   "file": "konectbus-east_anglia-B6.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Konectbus"
-  },
-  {
-   "id": "hedo-1",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "1",
-    "1A",
-    "1B"
-   ],
-   "name": "Clacton > Great Clacton",
-   "file": "hedo-1.csv",
-   "journeys": 88,
-   "days": [
-    "MF",
-    "SA",
-    "SU"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-2",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "2",
-    "2A"
-   ],
-   "name": "Clacton > Tendring > Lawford > Mistley",
-   "file": "hedo-2.csv",
-   "journeys": 30,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-3",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "3"
-   ],
-   "name": "Clacton > Thorpe-le-Soken > Upper Dovercourt > Harwich",
-   "file": "hedo-3.csv",
-   "journeys": 60,
-   "days": [
-    "MF",
-    "SA",
-    "SU"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-4",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "4",
-    "4A"
-   ],
-   "name": "Clacton > Jaywick",
-   "file": "hedo-4.csv",
-   "journeys": 121,
-   "days": [
-    "MF",
-    "SA",
-    "SU"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-5",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "5"
-   ],
-   "name": "Clacton > Bockings Elm",
-   "file": "hedo-5.csv",
-   "journeys": 53,
-   "days": [
-    "MF",
-    "SA",
-    "SU"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-6",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "6",
-    "6A"
-   ],
-   "name": "Clacton > Great Clacton > St Osyth > Point Clear",
-   "file": "hedo-6.csv",
-   "journeys": 86,
-   "days": [
-    "MF",
-    "SA",
-    "SU"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-7",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "7"
-   ],
-   "name": "Clacton > Holland-on-Sea > Frinton-on-Sea > Walton-on-the-Naze",
-   "file": "hedo-7.csv",
-   "journeys": 125,
-   "days": [
-    "MF",
-    "SA",
-    "SU"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-9",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "9",
-    "9A"
-   ],
-   "name": "Clacton > Kirby Cross > Frinton-on-Sea > Walton-on-the-Naze",
-   "file": "hedo-9.csv",
-   "journeys": 91,
-   "days": [
-    "MF",
-    "SA",
-    "SU"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-11",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "11"
-   ],
-   "name": "Colchester > Mile End > Highwoods",
-   "file": "hedo-11.csv",
-   "journeys": 14,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-40",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "40"
-   ],
-   "name": "Witham > Witham Town Centre",
-   "file": "hedo-40.csv",
-   "journeys": 34,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-41",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "41",
-    "41B"
-   ],
-   "name": "Sudbury > Cavendish > Baythorne End > Haverhill",
-   "file": "hedo-41.csv",
-   "journeys": 27,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-42",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "42"
-   ],
-   "name": "Sudbury > Leavenheath > Mile End > Colchester City Centre",
-   "file": "hedo-42.csv",
-   "journeys": 21,
-   "days": [
-    "MF",
-    "SA",
-    "SU"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-43",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "43"
-   ],
-   "name": "Sudbury > Assington > Great Horkesley > Colchester City Centre",
-   "file": "hedo-43.csv",
-   "journeys": 31,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-44",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "44",
-    "44A"
-   ],
-   "name": "Long Melford > Great Cornard > West Bergholt > Colchester City Centre",
-   "file": "hedo-44.csv",
-   "journeys": 55,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-45",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "45",
-    "45A"
-   ],
-   "name": "Sudbury > Bridge Street > Lawshall > Bury St Edmunds",
-   "file": "hedo-45.csv",
-   "journeys": 16,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-46",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "46",
-    "46A",
-    "46B"
-   ],
-   "name": "Bury St Edmunds > Cross Green > Acton > Sudbury",
-   "file": "hedo-46.csv",
-   "journeys": 62,
-   "days": [
-    "MF",
-    "SA",
-    "SU"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-47",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "47",
-    "47A"
-   ],
-   "name": "Sudbury > Glemsford > Brockley Green > Bury St Edmunds",
-   "file": "hedo-47.csv",
-   "journeys": 21,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-48",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "48"
-   ],
-   "name": "Bury St Edmunds > Great Whelnetham > Long Melford > Great Cornard",
-   "file": "hedo-48.csv",
-   "journeys": 3,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-49",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "49"
-   ],
-   "name": "Sudbury",
-   "file": "hedo-49.csv",
-   "journeys": 45,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-50",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "50"
-   ],
-   "name": "Sudbury > Newton Green > Boxford > Hadleigh",
-   "file": "hedo-50.csv",
-   "journeys": 53,
-   "days": [
-    "MF",
-    "SA",
-    "SU"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-51",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "51"
-   ],
-   "name": "Hadleigh > Bildeston > Great Finborough > Stowmarket",
-   "file": "hedo-51.csv",
-   "journeys": 12,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-52",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "52"
-   ],
-   "name": "Hadleigh > Aldham > Whatfield",
-   "file": "hedo-52.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-53",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "53",
-    "53A"
-   ],
-   "name": "Hadleigh > Cross Green > Felsham > Bury St Edmunds",
-   "file": "hedo-53.csv",
-   "journeys": 4,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-63",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "63",
-    "63A"
-   ],
-   "name": "Monkwick > Colchester > Colchester City Centre",
-   "file": "hedo-63.csv",
-   "journeys": 50,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-74",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "74",
-    "74B"
-   ],
-   "name": "Clacton > Thorrington > University of Essex > Colchester City Centre",
-   "file": "hedo-74.csv",
-   "journeys": 74,
-   "days": [
-    "MF",
-    "SA",
-    "SU"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-76",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "76"
-   ],
-   "name": "Clacton > Little Clacton > Elmstead Market > Colchester City Centre",
-   "file": "hedo-76.csv",
-   "journeys": 83,
-   "days": [
-    "MF",
-    "SA",
-    "SU"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-77",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "77",
-    "77A"
-   ],
-   "name": "Aingers Green > Frating > The Hythe > Colchester",
-   "file": "hedo-77.csv",
-   "journeys": 29,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-78",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "78"
-   ],
-   "name": "Clacton > Bockings Elm > Great Bentley > Brightlingsea",
-   "file": "hedo-78.csv",
-   "journeys": 32,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-80",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "80",
-    "80A"
-   ],
-   "name": "Boxted > Mile End > Colchester > Colchester City Centre",
-   "file": "hedo-80.csv",
-   "journeys": 17,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-81",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "81",
-    "81A"
-   ],
-   "name": "Dedham > Langham > Colchester > Colchester City Centre",
-   "file": "hedo-81.csv",
-   "journeys": 29,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-82",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "82",
-    "82A",
-    "82B"
-   ],
-   "name": "Colchester City Centre > Stanway > Wakes Colne > Colne Engaine",
-   "file": "hedo-82.csv",
-   "journeys": 15,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-83",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "83",
-    "83A",
-    "83B"
-   ],
-   "name": "Colchester City Centre > Eight Ash Green",
-   "file": "hedo-83.csv",
-   "journeys": 29,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-84",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "84"
-   ],
-   "name": "The Hythe > Colchester > Lexden > Stanway",
-   "file": "hedo-84.csv",
-   "journeys": 14,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-85",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "85"
-   ],
-   "name": "Sudbury > Sible Hedingham > High Garrett > Braintree Town Centre",
-   "file": "hedo-85.csv",
-   "journeys": 4,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-86",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "86"
-   ],
-   "name": "Sudbury > Castle Hedingham > High Garrett > Braintree Town Centre",
-   "file": "hedo-86.csv",
-   "journeys": 24,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-87",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "87"
-   ],
-   "name": "Great Yeldham > Sible Hedingham > High Garrett > Braintree Town Centre",
-   "file": "hedo-87.csv",
-   "journeys": 10,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-88",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "88",
-    "88A",
-    "88C"
-   ],
-   "name": "Halstead > Wakes Colne > Lexden > Colchester City Centre",
-   "file": "hedo-88.csv",
-   "journeys": 68,
-   "days": [
-    "MF",
-    "SA",
-    "SU"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-89",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "89",
-    "89A"
-   ],
-   "name": "Great Yeldham > Halstead > Eight Ash Green > Colchester City Centre",
-   "file": "hedo-89.csv",
-   "journeys": 30,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-91",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "91"
-   ],
-   "name": "Tollesbury > Tiptree > Witham Town Centre > Witham",
-   "file": "hedo-91.csv",
-   "journeys": 32,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-92",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "92"
-   ],
-   "name": "Colchester City Centre > Stanway > Salcott > Tollesbury",
-   "file": "hedo-92.csv",
-   "journeys": 18,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-95",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "95",
-    "95A"
-   ],
-   "name": "Tollesbury > Goldhanger > Maldon",
-   "file": "hedo-95.csv",
-   "journeys": 20,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-98",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "98A"
-   ],
-   "name": "Clacton > Great Holland > Kirby-le-Soken > Walton-on-the-Naze",
-   "file": "hedo-98.csv",
-   "journeys": 6,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-102",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "102"
-   ],
-   "name": "Colchester City Centre > Lawford > Ramsey > Harwich",
-   "file": "hedo-102.csv",
-   "journeys": 6,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-105",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "105"
-   ],
-   "name": "Walton-on-the-Naze > Weeley > Great Bromley > Colchester City Centre",
-   "file": "hedo-105.csv",
-   "journeys": 52,
-   "days": [
-    "MF",
-    "SA",
-    "SU"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-107",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "107"
-   ],
-   "name": "Walton-on-the-Naze > Kirby Cross > Little Bentley > Colchester City Centre",
-   "file": "hedo-107.csv",
-   "journeys": 6,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-109",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "109"
-   ],
-   "name": "Monkwick > Colchester > Old Heath > Rowhedge",
-   "file": "hedo-109.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-110",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "110"
-   ],
-   "name": "West Mersea > Abberton > Monkwick",
-   "file": "hedo-110.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-111",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "111"
-   ],
-   "name": "West Mersea > Abberton > Monkwick",
-   "file": "hedo-111.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-112",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "112"
-   ],
-   "name": "East Mersea > West Mersea > Abberton > Monkwick",
-   "file": "hedo-112.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-115",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "115"
-   ],
-   "name": "Great Holland > Clacton > Little Clacton > Thorpe-le-Soken",
-   "file": "hedo-115.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-118",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "118"
-   ],
-   "name": "Ramsey > Upper Dovercourt > Harwich",
-   "file": "hedo-118.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-122",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "122"
-   ],
-   "name": "Harwich > Dovercourt",
-   "file": "hedo-122.csv",
-   "journeys": 34,
-   "days": [
-    "MF",
-    "SA",
-    "SU"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-330",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "330"
-   ],
-   "name": "Braintree > Rayne > Great Notley",
-   "file": "hedo-330.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-716",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "716"
-   ],
-   "name": "Bildeston > Monks Eleigh > Acton > Great Cornard",
-   "file": "hedo-716.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-812",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "812"
-   ],
-   "name": "Witham > Kelvedon > Marks Tey > Coggeshall",
-   "file": "hedo-812.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-813",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "813"
-   ],
-   "name": "Wakes Colne > Chappel > Marks Tey > Coggeshall",
-   "file": "hedo-813.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-814",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "814"
-   ],
-   "name": "Halstead > Colne Engaine > Chappel > Coggeshall",
-   "file": "hedo-814.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-815",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "815"
-   ],
-   "name": "Braintree > Bradwell > Coggeshall",
-   "file": "hedo-815.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-816",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "816"
-   ],
-   "name": "Colchester > Old Heath",
-   "file": "hedo-816.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-818",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "818"
-   ],
-   "name": "White Colne > Earls Colne > Colne Engaine > Halstead",
-   "file": "hedo-818.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-819",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "819"
-   ],
-   "name": "Cressing > Silver End > Witham",
-   "file": "hedo-819.csv",
-   "journeys": 4,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-820",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "820"
-   ],
-   "name": "West Mersea > Layer Breton > Smyths Green > Tiptree",
-   "file": "hedo-820.csv",
-   "journeys": 3,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-821",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "821"
-   ],
-   "name": "Tollesbury > Tolleshunt DArcy > Great Totham > Tiptree",
-   "file": "hedo-821.csv",
-   "journeys": 3,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-822",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "822"
-   ],
-   "name": "Tollesbury > Tolleshunt DArcy > Tolleshunt Knights > Tiptree",
-   "file": "hedo-822.csv",
-   "journeys": 3,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-823",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "823"
-   ],
-   "name": "Kelvedon > Feering > Tiptree",
-   "file": "hedo-823.csv",
-   "journeys": 3,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-824",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "824"
-   ],
-   "name": "Heybridge > Wickham Bishops > Kelvedon > Tiptree",
-   "file": "hedo-824.csv",
-   "journeys": 3,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-901",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "901"
-   ],
-   "name": "Mount Bures > Chappel > Marks Tey > Stanway",
-   "file": "hedo-901.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-902",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "902"
-   ],
-   "name": "Wormingford > Fordham Heath > Stanway",
-   "file": "hedo-902.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-903",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "903"
-   ],
-   "name": "Kelvedon > Great Wigborough > Easthorpe > Stanway",
-   "file": "hedo-903.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-907",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "907"
-   ],
-   "name": "West Bergholt > Stanway",
-   "file": "hedo-907.csv",
-   "journeys": 3,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-B1",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "B1",
-    "B1A"
-   ],
-   "name": "Linton > Haverhill > Horringer > Bury St Edmunds",
-   "file": "hedo-B1.csv",
-   "journeys": 4,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-B5",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "B5"
-   ],
-   "name": "Bottisham > Newmarket > Kentford > Bury St Edmunds",
-   "file": "hedo-B5.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-D1",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "D1"
-   ],
-   "name": "Maldon > Purleigh > Maylandsea > Bradwell-on-Sea",
-   "file": "hedo-D1.csv",
-   "journeys": 20,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-D2",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "D2"
-   ],
-   "name": "Maldon > Purleigh > Maylandsea > Southminster",
-   "file": "hedo-D2.csv",
-   "journeys": 16,
-   "days": [
-    "MF",
-    "SA"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-HD2",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "HD2"
-   ],
-   "name": "Finchingfield > Blackmore End > Halstead > Sible Hedingham",
-   "file": "hedo-HD2.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-HD3",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "HD3"
-   ],
-   "name": "Ridgewell > Belchamp Otten > Tilbury Juxta Clare > Sible Hedingham",
-   "file": "hedo-HD3.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-HD4",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "HD4"
-   ],
-   "name": "Sudbury > Bulmer > Little Maplestead > Sible Hedingham",
-   "file": "hedo-HD4.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-HD5",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "HD5"
-   ],
-   "name": "Clare > Borley > Gestingthorpe > Sible Hedingham",
-   "file": "hedo-HD5.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-HD6",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "HD6"
-   ],
-   "name": "Great Yeldham > Sturmer > Stambourne > Sible Hedingham",
-   "file": "hedo-HD6.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-M1",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "M1"
-   ],
-   "name": "Parkeston > Upper Dovercourt > Bradfield > Manningtree",
-   "file": "hedo-M1.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-M2",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "M2"
-   ],
-   "name": "Langham > Dedham > Ardleigh > Manningtree",
-   "file": "hedo-M2.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-M3",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "M3"
-   ],
-   "name": "Wix > Hare Green > Little Bromley > Manningtree",
-   "file": "hedo-M3.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-O4",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "O4"
-   ],
-   "name": "Stanway > Ardleigh > Capel St Mary > Chantry",
-   "file": "hedo-O4.csv",
-   "journeys": 3,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-O6",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "O6"
-   ],
-   "name": "Upper Dovercourt > Bradfield > Cattawade > Chantry",
-   "file": "hedo-O6.csv",
-   "journeys": 3,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-O8",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "O8"
-   ],
-   "name": "Sudbury > Hadleigh > Chantry",
-   "file": "hedo-O8.csv",
-   "journeys": 3,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-PL1",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "PL1"
-   ],
-   "name": "Tollesbury > Tolleshunt DArcy > Heybridge > Maldon",
-   "file": "hedo-PL1.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-PL2",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "PL2"
-   ],
-   "name": "Tiptree > Great Totham > Maldon",
-   "file": "hedo-PL2.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-TL1",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "TL1"
-   ],
-   "name": "Thorpe-le-Soken > Walton-on-the-Naze > Kirby Cross",
-   "file": "hedo-TL1.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-TL2",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "TL2"
-   ],
-   "name": "Thorpe-le-Soken > Frinton-on-Sea",
-   "file": "hedo-TL2.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-TL3",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "TL3"
-   ],
-   "name": "Thorpe-le-Soken > Frinton-on-Sea",
-   "file": "hedo-TL3.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-TL4",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "TL4"
-   ],
-   "name": "Thorpe-le-Soken > Frinton-on-Sea > Kirby Cross",
-   "file": "hedo-TL4.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-TL5",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "TL5"
-   ],
-   "name": "Thorpe-le-Soken > Walton-on-the-Naze > Kirby-le-Soken",
-   "file": "hedo-TL5.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-TL7",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "TL7"
-   ],
-   "name": "Beaumont > Wix > Thorpe-le-Soken",
-   "file": "hedo-TL7.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-TU1",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "TU1"
-   ],
-   "name": "Tendring > Great Oakley > Thorpe-le-Soken > Frinton-on-Sea",
-   "file": "hedo-TU1.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
-  },
-  {
-   "id": "hedo-TU2",
-   "region": "Suffolk & Essex (TXC)",
-   "routes": [
-    "TU2"
-   ],
-   "name": "Clacton > Weeley Heath > Thorpe-le-Soken > Frinton-on-Sea",
-   "file": "hedo-TU2.csv",
-   "journeys": 2,
-   "days": [
-    "MF"
-   ],
-   "operator": "Central Connect (KonectBuses)"
+   ]
   }
  ],
- "feed_version": "20261116_042649",
- "generated": "2026-11-16",
+ "feed_version": "20261127_052724",
+ "generated": "2026-11-30",
  "term_month": [
   "2027-01-11",
   "2027-02-07"
- ],
- "operator_list": [
-  "Central Connect",
-  "Konectbus"
  ]
 }
