@@ -1729,6 +1729,13 @@ function fundBlock(s){return `<div style="margin:4px 0 8px">${fundKeyForm()}<p s
 const fkColour=(key,label,val)=>`<div style="display:flex;flex-direction:column;gap:4px;font-size:13px"><span>${label}</span><span style="display:flex;gap:6px;align-items:center"><input type="color" data-fk="${key}" value="${val}" style="width:40px;height:30px;padding:2px;border:1px solid #c5d0e0;border-radius:6px;background:#fff;cursor:pointer"><input type="text" data-fkhex="${key}" value="${val}" maxlength="7" spellcheck="false" style="width:92px;font-family:monospace;font-size:13px"></span></div>`;
 function fundKeyForm(){const k=state.fundKey||{}, f=state.funding||{}; return `<div style="margin:6px 0 10px;padding:8px 10px;border:1px solid #d6e0ef;border-radius:8px"><p style="margin:0 0 6px;font-size:13px;font-weight:600">Funded journeys key</p><div class="row" style="gap:12px;flex-wrap:wrap;align-items:center"><label class="field" style="flex:1 1 100%">Text <input type="text" data-fk="text" maxlength="140" value="${esc(k.text??"Highlighted journeys are funded")}" style="width:100%"></label>${fkColour("bg","Band colour",k.bg||fundCol())}${fkColour("logoBg","Logo panel colour",k.logoBg||f.logoBg||"#2A5288")}${fkColour("textCol","Text colour",k.textCol||f.textCol||"#1E3A73")}<label class="field">Logo (optional) <input type="file" data-fkfile accept="image/png,image/jpeg,image/svg+xml"></label>${k.logo?`<button type="button" class="linkbtn" data-fkremove>Remove the logo</button>`:""}</div></div>`}   // a single time that runs on school days only (marked †)
 function jrnTime(s,j){const v=s.times.map(r=>r[j]).find(x=>x!==undefined&&x!==null&&x!==""&&x!=="-"); return typeof v==="number"?`${String(Math.floor(v/60)%24).padStart(2,"0")}:${String(v%60).padStart(2,"0")}`:String(v??"")}
+// remove one stop (row) from a timetable table, moving its cell marks up so the rest stay on the right times
+function removeSectionStop(s,k){
+  s.stops.splice(k,1); s.times.splice(k,1);
+  const remap=o=>{if(!o)return o; const out={}; Object.keys(o).forEach(key=>{const [a,b]=key.split("|").map(Number); if(a===k)return; out[(a>k?a-1:a)+"|"+b]=o[key]}); return out};
+  s.schCells=remap(s.schCells); s.fundCells=remap(s.fundCells);
+  if(s.fundAnchor){ if(s.fundAnchor[0]===k) delete s.fundAnchor; else if(s.fundAnchor[0]>k) s.fundAnchor=[s.fundAnchor[0]-1,s.fundAnchor[1]] }
+}
 function renderSectionsUI(){
   const box=$("sections");
   if(!state.sections.length){box.innerHTML=`<p class="hint">Upload a file to set up the days.</p>`;return}
@@ -1747,6 +1754,7 @@ function renderSectionsUI(){
     ${jmodeBar(s)}${s.jmode==="fund"?fundBlock(s):`
     <details class="jrn"><summary>Journeys (${s.cols.length}) · tick school days only, or not school days</summary>${s.cols.map((c,j)=>`<div class="jrnrow" style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"><label class="check"><input type="checkbox" data-colsch="${j}"${c.sch?" checked":""}> ${esc(c.route||state.route)} · ${esc(jrnTime(s,j))}</label><label class="check"><input type="checkbox" data-colnsch="${j}"${c.nsch?" checked":""}> Not school days</label></div>`).join("")}</details>
     <details class="jrn"><summary>Single times on school days only · click a time to mark it</summary><div style="overflow-x:auto"><table style="border-collapse:collapse;font-size:13px"><tr><th></th>${s.cols.map((c,j)=>`<th style="padding:2px 6px;font-weight:600">${esc(c.route||state.route)}</th>`).join("")}</tr>${s.stops.map((x,i)=>`<tr><th style="text-align:left;padding:2px 8px 2px 0;font-weight:400;white-space:nowrap">${esc(x.stop||x.town)}</th>${s.cols.map((c,j)=>{const v=s.times[i]&&s.times[i][j]; if(!v||v==="-")return `<td style="padding:2px 6px;color:#aab">–</td>`; const on=schCell(s,i,j); return `<td style="padding:0"><button type="button" data-schcell="${i}|${j}" style="border:0;border-radius:4px;padding:2px 6px;cursor:pointer;background:${on?"#CFE8F5":"transparent"};font:inherit">${esc(tmStr(v))}${on?" †":""}</button></td>`}).join("")}</tr>`).join("")}</table></div></details>`}
+    <details class="jrn"><summary>Stops (${s.stops.length}) · remove a stop you don't need</summary>${s.stops.map((st,k)=>`<div class="jrnrow" style="display:flex;gap:10px;align-items:center"><span style="flex:1">${esc(st.town)}${st.stop?", "+esc(st.stop):""}</span><button type="button" class="linkbtn" data-rmstop="${k}">Remove stop</button></div>`).join("")}</details>
     ${i>0?`<label class="check"><input type="checkbox" data-k="newPage" ${s.newPage!==false?"checked":""}> Start on a new page</label>`:""}
   </div>`}).join("")+`<datalist id="detailList">${DETAILS.map(d=>`<option value="${d}">`).join("")}</datalist>`;
   box.querySelectorAll("[data-schcell]").forEach(b=>b.addEventListener("click",()=>{const el=b.closest(".sec"), s=state.sections[+el.dataset.i], k=b.dataset.schcell; s.schCells=s.schCells||{}; if(s.schCells[k])delete s.schCells[k]; else s.schCells[k]=true; renderKeyUI(); render(); renderSectionsUI()}));
@@ -1759,6 +1767,7 @@ function renderSectionsUI(){
   box.onchange=e=>{const t=e.target; if(!t.dataset||t.dataset.fkfile===undefined)return; const f=t.files[0]; if(!f)return; const r=new FileReader();
     r.onload=()=>{state.fundKey=Object.assign({},state.fundKey||{},{logo:{url:r.result,fmt:(f.type.split("/")[1]||"png").replace("svg+xml","svg").replace("jpeg","jpg")}}); renderKeyUI(); render()}; r.readAsDataURL(f)};
   box.addEventListener("click",e=>{if(!e.target.closest||!e.target.closest("[data-fkremove]"))return; state.fundKey=Object.assign({},state.fundKey||{},{logo:null}); renderKeyUI(); render()});
+  box.querySelectorAll("[data-rmstop]").forEach(b=>b.addEventListener("click",()=>{const el=b.closest(".sec"), s=state.sections[+el.dataset.i]; removeSectionStop(s,+b.dataset.rmstop); renderKeyUI(); render(); renderSectionsUI()}));
   box.querySelectorAll("[data-jmode]").forEach(b=>b.addEventListener("click",()=>{const s=state.sections[+b.closest(".sec").dataset.i]; s.jmode=b.dataset.jmode; renderSectionsUI()}));
   box.querySelectorAll("[data-fundcell]").forEach(b=>b.addEventListener("click",e=>{
     const s=state.sections[+b.closest(".sec").dataset.i], [i,j]=b.dataset.fundcell.split("|").map(Number);
@@ -2598,6 +2607,8 @@ function mapLayout(cfg){
 
   /* route every route along the roads */
   const routeOf=r=>{
+    // a route drawn from a fixed line (project file "fixed"): the line is used as it is, with no road routing
+    if(r.fixed&&r.fixed.length>1)return {legs:[{nodes:null,pts:r.fixed}],warn:[]};
     // with BODS data the line goes through every stop the bus calls at, not just the timing points, so it follows the real roads
     const via=withVias(r,(typeof bodsVia==="function"&&bodsVia(r))||r.stops);
     const ck=via.map(s=>s.lon.toFixed(6)+","+s.lat.toFixed(6)).join(";");
@@ -3988,7 +3999,7 @@ function mapCfg(){
   const routes=mapState.routes.map((r,i)=>{const o=am[r.id]||{}, term=new Set(), stops=r.stops.map((s,j)=>{const k=mapKeyOf(s);
       const sch=o.sch&&k in o.sch?!!o.sch[k]:!!s.schOnly, auto=(r.termini||new Set()).has(j), t=o.term&&k in o.term?!!o.term[k]:auto, lab=o.lab&&o.lab[k]||"";
       if(t)term.add(j); return sch===!!s.schOnly&&!lab?s:{...s,schOnly:sch,badgeId:lab||undefined}});
-    return {id:r.id,color:mapColour(r.id,i),tcol:(state.routeText||{})[r.id]||null,termini:term,stops,back:r.back,dashAll:!!o.dashAll,keyLab:o.keyLab||"",vias:(mapState.via&&mapState.via[r.id])||null}}).map(r=>{
+    return {id:r.id,color:mapColour(r.id,i),tcol:(state.routeText||{})[r.id]||null,termini:term,stops,back:r.back,dashAll:!!o.dashAll,keyLab:o.keyLab||"",vias:(mapState.via&&mapState.via[r.id])||null,fixed:(mapState.fixed&&mapState.fixed[r.id])||null}}).map(r=>{
     // stops that still have no position are left out; terminus indices follow the stops that remain
     const keep=[],term=new Set(); r.stops.forEach((s,i)=>{if(isFinite(s.lat)&&isFinite(s.lon)){if(r.termini.has(i))term.add(keep.length);keep.push(s)}});
     if(keep.length){term.add(0);term.add(keep.length-1)} return {...r,stops:keep,termini:term}});
@@ -6200,14 +6211,14 @@ const mapSaveFile=async()=>{const msg=$("status");
   const routes=R.map(r=>({id:r.id,termini:[...r.termini],stops:r.stops.map(s=>({town:s.town,stop:s.stop,code:s.code||"",lat:isFinite(s.lat)?s.lat:null,lon:isFinite(s.lon)?s.lon:null}))}));
   const colors={}; R.forEach((r,i)=>{colors[r.id]=mapColour(r.id,i)});
   const d={kind:RS_KIND,v:1,app:"Central Connect Route Studio",saved:new Date().toISOString(),valid:state.valid,
-    tools:{map:{routes,source:mapState.source||"",title:mapState.title||"",colors,routeText:state.routeText||{},snap:mapSnapW(),amend:mapState.amend||{},via:mapState.via||{},headBlocks:mapState.headBlocks||null,schLabel:mapState.schLabel||"",merge:!!mapState.merge,loop:mapState.loop!==false,keyOv:mapState.keyOv||null,funding:mapState.funding||null}},W:{routes:[],nets:[]},guide:{}};
+    tools:{map:{routes,source:mapState.source||"",title:mapState.title||"",colors,routeText:state.routeText||{},snap:mapSnapW(),amend:mapState.amend||{},via:mapState.via||{},fixed:mapState.fixed||null,headBlocks:mapState.headBlocks||null,schLabel:mapState.schLabel||"",merge:!!mapState.merge,loop:mapState.loop!==false,keyOv:mapState.keyOv||null,funding:mapState.funding||null}},W:{routes:[],nets:[]},guide:{}};
   const nm=`Map - ${R.map(r=>r.id).join(" & ").slice(0,60)}${state.valid?" - "+state.valid:""}`.replace(/[\\/:*?"<>|]/g,"");
   await offer(new Blob([JSON.stringify(d,rsOut)],{type:"application/json"}),nm+".json","Map file")};
 document.querySelectorAll("[data-mapsave]").forEach(b=>b.addEventListener("click",mapSaveFile));
 function mapOpenFile(m){
   mapSetKind("route");
   Object.entries(m.colors||{}).forEach(([k,v])=>{state.routeColors[k]=v});
-  mapRestoreW(m.snap); mapState.title=m.title||mapState.title; mapState.amend=m.amend||{}; mapState.via=m.via||{}; mapState.headBlocks=m.headBlocks||null; mapState.schLabel=m.schLabel||""; mapState.merge=!!m.merge; $("mapMerge").checked=!!mapState.merge; mapState.loop=m.loop!==false; $("mapLoop").checked=mapState.loop; mapState.keyOv=m.keyOv||null; mapState.funding=m.funding||null; state.routeText=m.routeText||{};
+  mapRestoreW(m.snap); mapState.title=m.title||mapState.title; mapState.amend=m.amend||{}; mapState.via=m.via||{}; mapState.fixed=m.fixed||null; mapState.headBlocks=m.headBlocks||null; mapState.schLabel=m.schLabel||""; mapState.merge=!!m.merge; $("mapMerge").checked=!!mapState.merge; mapState.loop=m.loop!==false; $("mapLoop").checked=mapState.loop; mapState.keyOv=m.keyOv||null; mapState.funding=m.funding||null; state.routeText=m.routeText||{};
   mapState.example=false; mapState.own=true; mapState.fileSecs=null; mapState.ttSections=null;
   const routes=(m.routes||[]).map(r=>({id:r.id,termini:new Set(r.termini||[]),stops:r.stops.map(s=>({town:s.town,stop:s.stop,code:s.code||"",lat:s.lat==null?NaN:s.lat,lon:s.lon==null?NaN:s.lon}))}));
   mapSetRoutes(routes,m.source||"Map file",false);
