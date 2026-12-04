@@ -4031,6 +4031,29 @@ function mapCfg(){
   if(page.W&&((mapState.orient==="landscape"&&page.W<page.H)||(mapState.orient==="portrait"&&page.W>page.H)))[page.W,page.H]=[page.H,page.W];
   return {routes,...page,keyOv:mapState.keyOv||null,loop:mapState.dir==="both"||mapState.loop!==false,merge:!!mapState.merge,funding:mapState.funding||null,schLabel:mapState.schLabel||"",headBlocks:mapState.headBlocks&&mapState.headBlocks.length?mapState.headBlocks:null,margin:mapState.margin==null?1:mapState.margin,shiftX:mapState.shiftX||0,textScale:(mapState.textPct||100)/100,insetPct:mapState.insetPct||100,repeatTown:!!mapState.repeatTown,data:D&&D.data,graph:D&&D.graph,cache:mapState.cache,valid:state.valid,notes:mapState.notes,showKey:mapState.showKey,orient:mapState.orient,insets:mapState.insets!==false&&mapState.kind!=="school",title:mapState.title||"",style:mapState.style||"auto",bandGap:!!mapState.bandGap,credits:mapState.credits!==false,headMode:mapState.headMode||"routes",headText:mapState.headText||"",keyScale:mapState.keyScale||1,schoolDash:mapState.schoolDash!==false,validText:mapState.validText||"",fade:mapState.fade!==false,school:mapState.kind==="school"?SCHOOL:null};
 }
+// shift-click on the map adds a road to the nearest route (alt-shift-click removes an added point)
+function mapSegDist(lon,lat,a,b){const k=Math.cos(52*Math.PI/180), px=lon*k, py=lat, ax=a.lon*k, ay=a.lat, bx=b.lon*k, by=b.lat, dx=bx-ax, dy=by-ay, L=dx*dx+dy*dy||1e-12;
+  let t=((px-ax)*dx+(py-ay)*dy)/L; t=Math.max(0,Math.min(1,t)); const qx=ax+t*dx, qy=ay+t*dy; return {d:Math.hypot(px-qx,py-qy), t}}
+function mapShiftClick(e){
+  const svg=e.currentTarget, pt=svg.createSVGPoint(); pt.x=e.clientX; pt.y=e.clientY;
+  const q=pt.matrixTransform(svg.getScreenCTM().inverse()), [lon,lat]=mapState.last.toLL(q.x,q.y);
+  if(e.altKey){ // remove the added point nearest the click
+    let hit=null; Object.keys(mapState.via||{}).forEach(rid=>(mapState.via[rid]||[]).forEach((v,i)=>{const [vx,vy]=mapState.last.toPage(v.lon,v.lat), d=Math.hypot(vx-q.x,vy-q.y); if(d<12&&(!hit||d<hit.d))hit={d,rid,i}}));
+    if(hit){ mapState.via[hit.rid].splice(hit.i,1); mapState.cache=new Map(); mapDraw() } return }
+  let best=null;
+  mapState.routes.forEach(r=>{ const st=r.stops.filter(x=>isFinite(x.lat)&&isFinite(x.lon));
+    for(let i=0;i<st.length-1;i++){ const d=mapSegDist(lon,lat,st[i],st[i+1]); if(!best||d.d<best.d) best={d:d.d,t:d.t,rid:r.id,i,st,seg:[st[i],st[i+1]]} } });
+  if(!best)return;
+  const key=x=>x.town+"|"+x.stop, list=(mapState.via[best.rid]||[]).slice();
+  const group=list.map((v,idx)=>({v,idx})).filter(g=>g.v.after===key(best.seg[0]));
+  const tOf=v=>mapSegDist(v.lon,v.lat,best.seg[0],best.seg[1]).t;
+  const nv={lat:+lat.toFixed(6),lon:+lon.toFixed(6),after:key(best.seg[0])};
+  let at;
+  if(group.length){ const later=group.find(g=>tOf(g.v)>best.t); at=later?later.idx:group[group.length-1].idx+1 }
+  else { // no points on this leg yet: go after the last point on any earlier leg of this route
+    const earlier=best.st.slice(0,best.i).map(key); let last=-1; list.forEach((v,idx)=>{if(earlier.includes(v.after))last=idx}); at=last+1 }
+  list.splice(at,0,nv); mapState.via[best.rid]=list; mapState.cache=new Map(); mapDraw();
+}
 function mapDraw(){
   if(!window.jspdf){$("sheets").innerHTML='<p class="empty">The PDF tool did not load. Check your connection and reload the page.</p>';return}
   if(mapFromTT()&&mapState.ttSections!==state.sections){mapSyncFromTT();return}
@@ -4040,6 +4063,7 @@ function mapDraw(){
   const res=mapLayout(cfg); mapState.last=res; mapState.keyAuto=res.ops.keyAuto||[]; mapKeyUi();
   $("pages").textContent=`A4 ${res.W>res.H?"landscape":"portrait"} · Route map`;
   $("sheets").innerHTML=`<div class="page${res.W>res.H?" land":""}">${mapSvg(res.ops,res.W,res.H)}</div>`;
+  const svgEl=$("sheets").querySelector("svg"); if(svgEl){ svgEl.addEventListener("click",e=>{ if(e.shiftKey){ e.preventDefault(); mapShiftClick(e) } }); svgEl.setAttribute("title","Shift-click a road to add it to the route. Alt-shift-click removes an added point.") }
   const w=$("mapRouteWarn"); w.hidden=!res.warn.length||res.coverage<0.6; w.textContent=res.warn.slice(0,3).join(" ");
   mapRenderData();
 }
