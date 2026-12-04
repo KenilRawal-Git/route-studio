@@ -1417,11 +1417,12 @@ function layout(){
       T(url,572.6,mid-1.6,8.5,"semibold",C.pipe,"right");
       T("Free on the App Store and Google Play",572.6,mid+8.6,7.5,"light","#d5def2","right");
       ops.push({k:"link",x:572.6-uw,y:mid-10,w:uw,h:12,url:APP_URL}); }
-    if(hasKey){
+    if(hasKey){ const k0=ops.length;
       R(19.84,G.keyTop-kH,557.8,21.82+kH,C.keybar,5);
       KL.lines.forEach((ln,li)=>{ let x=26.28; const by=785.61-kH+li*12.5, sz=KL.size;
         if(li===0){ T("KEY",x,by,sz,"semibold",C.banner); x+=width("KEY",sz,"semibold")+sz*.28; T("|",x,by,sz,"light",C.pipe); x+=sz*.594 }
         ln.forEach(([t,w,c])=>{T(t,x,by,sz,w,c);x+=width(t,sz,w)}) });
+      ops.keyRange=[k0,ops.length];
     }
     const drawN=(N,L,Y,H)=>{ R(19.84,Y,557.8,H,N.bg||"#C6E0FB",5); R(19.84,Y,TFLW,H,N.logoBg||"#2A5288",5);
       if(N.logo){ const ar=logoAr(N.logo.url), bw=TFLW-12, bh=H-10; let w=bw, h=bh;   // keep the logo's own proportions, centred in its panel
@@ -1498,7 +1499,7 @@ function layout(){
     if(!withCodesGap&&!hasCodes)y-=tight; tight=0;
     const barY=y, tableR=CX+n*CW;
     if(hasCodes){
-      sec.cols.slice(c0,c1).forEach((c,j)=>{ if(!c.code)return; const x=CX+j*CW;
+      sec.cols.slice(c0,c1).forEach((c,j)=>{ if(!c.code)return; ops.keyUsed=true; const x=CX+j*CW;
         Lc(x,barY-19.84,x,barY-0.05,C.line,.25); Lc(x+CW,barY-19.84,x+CW,barY-0.05,C.line,.25);
         const cw=CW-3;
         if(c.code.includes("/")&&width(c.code,FS.code,"semibold")>cw){ const k=c.code.indexOf("/")+1, a=c.code.slice(0,k), b=c.code.slice(k), fs=Math.min(shrink(a,FS.code,5.5,"semibold",cw),shrink(b,FS.code,5.5,"semibold",cw));
@@ -1539,7 +1540,7 @@ function layout(){
       L.forEach((ln,k)=>{ let x=24.44; const sp=width(" ",fs,"normal");
         ln.forEach(([w,wt],q)=>{ const rest=maxW-(x-24.44); const txt=k===L.length-1&&q===ln.length-1?fit(w,fs,wt,rest):w; T(txt,x,y0+k*lh,fs,wt,C.ink); x+=width(w,fs,wt)+sp }) });
       const tb=ry+RH/2+1+.35*FC;
-      for(let j=0;j<n;j++){const v0=sec.times[i][c0+j]; if(fundCell(sec,i,c0+j)){R(CX+j*CW,ry,CW,RH,fundCol()); ops.hasFund=true} if(v0){const v=tmStr(v0)+(schCell(sec,i,c0+j)?"†":""); const z=shrink(v,FC,FS.min,FS.timeW,CW-4); T(fit(v,z,FS.timeW,CW-4),CX+j*CW+CW/2,tb,z,FS.timeW,C.ink,"center")}}
+      for(let j=0;j<n;j++){const v0=sec.times[i][c0+j]; if(fundCell(sec,i,c0+j)){R(CX+j*CW,ry,CW,RH,fundCol()); ops.hasFund=true} if(v0){if(schCell(sec,i,c0+j))ops.keyUsed=true; const v=tmStr(v0)+(schCell(sec,i,c0+j)?"†":""); const z=shrink(v,FC,FS.min,FS.timeW,CW-4); T(fit(v,z,FS.timeW,CW-4),CX+j*CW+CW/2,tb,z,FS.timeW,C.ink,"center")}}
     }
     sec.cols.slice(c0,c1).forEach((c,j)=>{ if(!c.gap||!c.label)return; const span=c.span||1, lines=depWrap(c.label,8.5,"semibold",span*CW-4), lh=10.5, mid=y+(r1-r0)*RH/2;
       lines.forEach((ln,k)=>T(ln,CX+j*CW+span*CW/2,mid-(lines.length-1)*lh/2+k*lh+3,8.5,"semibold","#4A8FD6","center")) });
@@ -1609,6 +1610,8 @@ function layout(){
     if(y+14+hgt>bottom){page();y=G.bannerY}
     const y0=Math.min(y+25,bottom-2-hgt); lines.forEach((l,i)=>T(l,22.68,y0+i*LH,12,"semibold",C.dir));
   }
+  // the key only appears on pages whose tables show a key code or a † mark
+  pages.forEach(pg=>{ if(pg.keyUsed||!pg.keyRange)return; pg.splice(pg.keyRange[0],pg.keyRange[1]-pg.keyRange[0]) });
   // the funded notices only appear on pages whose tables have highlighted journeys
   pages.forEach(pg=>{ if(pg.hasFund)return; for(let q=pg.length-1;q>=0;q--) if(pg[q].note) pg.splice(q,1) });
   return pages;
@@ -4970,7 +4973,7 @@ function gTT(e){
       O.L(X0,ry+RH,tableR,ry+RH,GC.line,.3,.8);
       const {z,L}=stopLines(sec.stops[i],f.SW-7,fs), lh=z*1.12, y0=ry+RH/2+.36*z-(L.length-1)*lh/2;
       L.forEach((runs,k)=>O.TR(runs,X0+3.5,y0+k*lh,z));
-      for(let j=0;j<n;j++){const v0=sec.times[i][c0+j]; if(fundCell(sec,i,c0+j))O.R(CX+j*CW,ry,CW,RH,fundCol()); if(v0){const v=tmStr(v0)+(schCell(sec,i,c0+j)?"†":""); const zz=gFitSize(v,fs,"normal",CW-3,3.8);O.T(fit(v,zz,"normal",CW-3),CX+j*CW+CW/2,ry+RH/2+.36*fs,zz,"normal",GC.ink,"center")}}
+      for(let j=0;j<n;j++){const v0=sec.times[i][c0+j]; if(fundCell(sec,i,c0+j))O.R(CX+j*CW,ry,CW,RH,fundCol()); if(v0){if(schCell(sec,i,c0+j))ops.keyUsed=true; const v=tmStr(v0)+(schCell(sec,i,c0+j)?"†":""); const zz=gFitSize(v,fs,"normal",CW-3,3.8);O.T(fit(v,zz,"normal",CW-3),CX+j*CW+CW/2,ry+RH/2+.36*fs,zz,"normal",GC.ink,"center")}}
     }
     O.L(X0,y,tableR,y,GC.line,.3,.8);
     y+=(r1-r0)*RH;
