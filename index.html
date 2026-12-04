@@ -1897,7 +1897,12 @@ $("file").addEventListener("change",()=>{const f=$("file").files[0]; if(f)handle
 ["dragleave","drop"].forEach(ev=>$("drop").addEventListener(ev,e=>{e.preventDefault();$("drop").classList.remove("over")}));
 $("drop").addEventListener("drop",e=>{const f=e.dataTransfer.files[0]; if(f)handleFile(f)});
 
-$("route").addEventListener("input",()=>{const old=state.route;state.route=$("route").value.trim()||"5";if(state.routeColors[old]&&old!==state.route){} renderRouteUI();render()});
+// changing the route number renames the route in every journey, and keeps its colour, instead of leaving the old number behind as a second route
+$("route").addEventListener("input",()=>{const old=state.route, nw=$("route").value.trim()||"5"; state.route=nw;
+  if(old!==nw){ state.sections.forEach(s=>s.cols.forEach(c=>{if(c.route===old)c.route=nw}));
+    if(state.routeColors[old]!==undefined){state.routeColors[nw]=state.routeColors[old]; delete state.routeColors[old]}
+    if(state.routeText&&state.routeText[old]!==undefined){state.routeText[nw]=state.routeText[old]; delete state.routeText[old]} }
+  renderRouteUI();render()});
 $("valid").addEventListener("input",()=>{state.valid=$("valid").value;render()});
 $("label").addEventListener("input",()=>{state.label=$("label").value;render()});
 $("endNote").addEventListener("input",()=>{state.endNote=$("endNoteOn").checked?$("endNote").value.trim():"";render()});
