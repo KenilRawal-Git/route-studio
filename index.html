@@ -1707,10 +1707,13 @@ function keyLayout(items){
   let last=null;
   for(let size=10;size>=6;size-=.5){
     const lines=[]; let cur=[], w=width("KEY",size,"semibold")+size*.28+size*.594;
-    items.forEach((k,i)=>{ const a=[k.code+" ","medium",C.banner], b=[k.meaning+(i<items.length-1?"    ":""),"light",C.banner];
-      const iw=width(a[0],size,a[1])+width(b[0],size,b[1]);
-      if(cur.length&&w+iw>545){ lines.push(cur); cur=[]; w=0 }
-      cur.push(a,b); w+=iw });
+    // pieces are the code, then each word of the meaning, so a long note wraps onto the next line instead of running off the page
+    items.forEach((k,i)=>{ const pieces=[[k.code+" ","medium",C.banner]];
+      const words=String(k.meaning||"").split(/\s+/).filter(Boolean);
+      words.forEach((wd,wi)=>pieces.push([wd+(wi<words.length-1?" ":(i<items.length-1?"    ":"")),"light",C.banner]));
+      pieces.forEach(pc=>{ const pw=width(pc[0],size,pc[1]);
+        if(cur.length&&w+pw>545){ lines.push(cur); cur=[]; w=0 }
+        cur.push(pc); w+=pw }) });
     lines.push(cur); last={size,lines};
     if(lines.length<=2) return last;
   }
@@ -4033,7 +4036,7 @@ function mapDraw(){
     $("sheets").innerHTML=`<p class="empty">${mapState.missing.length?"Finding your stops…":"Add your stops to see the map."}</p>`;return}
   const res=mapLayout(cfg); mapState.last=res; mapState.keyAuto=res.ops.keyAuto||[]; mapKeyUi();
   $("pages").textContent=`A4 ${res.W>res.H?"landscape":"portrait"} · Route map`;
-  $("sheets").innerHTML=`<div class="page${res.W>res.H?" land":""}">${mapSvg(res.ops,res.W,res.H,MAPX.HEAD)}</div>`;   // the preview leaves out the header band
+  $("sheets").innerHTML=`<div class="page${res.W>res.H?" land":""}">${mapSvg(res.ops,res.W,res.H)}</div>`;
   const w=$("mapRouteWarn"); w.hidden=!res.warn.length||res.coverage<0.6; w.textContent=res.warn.slice(0,3).join(" ");
   mapRenderData();
 }
