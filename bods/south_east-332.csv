@@ -1,7 +1,7 @@
 MF
 Stansted Airport > Great Dunmow > Felsted > Braintree Town Centre
 Route,NaPTAN,Latitude,Longitude,332
-Codes,,,,
+Codes,,,,SCH
 "Stansted Airport, Coach Station",1500IM187P,51.889134,0.263372,15:10
 "Takeley, The Four Ashes",150020015004,51.867804,0.267094,15:16
 "Great Dunmow, Helena Romanes School",1500HRSCHOOL,51.882144,0.354681,15:32
@@ -13,7 +13,7 @@ Codes,,,,
 
 Braintree Town Centre > Rayne > Great Dunmow > Stansted Airport
 Route,NaPTAN,Latitude,Longitude,332
-Codes,,,,
+Codes,,,,SCH
 "Braintree Town Centre, Bus Interchange",1500IM183F,51.877649,0.554941,07:35
 "Braintree, Railway Station",1500IM375,51.875353,0.556336,07:37
 "Rayne, The Welsh Princess",1500RAY5,51.87536,0.509248,07:47

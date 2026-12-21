@@ -10,9 +10,10 @@
   "SCH": "Schooldays only",
   "SH": "School holidays only",
   "FO": "Fridays only",
-  "MOTUTH": "Mondays, Tuesdays and Thursdays only",
   "WEFR": "Wednesdays and Fridays only",
-  "WO": "Wednesdays only"
+  "MOTUTH": "Mondays, Tuesdays and Thursdays only",
+  "WO": "Wednesdays only",
+  "TUWETH": "Tuesdays, Wednesdays and Thursdays only"
  },
  "groups": [
   {
@@ -24,7 +25,7 @@
    ],
    "name": "Norwich City Centre > Newton Flotman > Aslacton > Diss",
    "file": "east_anglia-1.csv",
-   "journeys": 17,
+   "journeys": 20,
    "days": [
     "MF",
     "SA"
@@ -65,7 +66,7 @@
    ],
    "name": "Peterborough > Orton Longueville > Lynch Wood > Yaxley",
    "file": "east_anglia-24.csv",
-   "journeys": 80,
+   "journeys": 100,
    "days": [
     "MF",
     "SA",
@@ -80,7 +81,7 @@
    ],
    "name": "Peterborough > Woodston > Orton Waterville > Yaxley",
    "file": "east_anglia-25.csv",
-   "journeys": 32,
+   "journeys": 37,
    "days": [
     "MF",
     "SA",
@@ -94,9 +95,9 @@
     "26",
     "26A"
    ],
-   "name": "Peterborough > Yaxley > Hampton",
+   "name": "Yaxley > Lodge Way Hail&Ride (26) > Thorpe Wood > Peterborough",
    "file": "east_anglia-26.csv",
-   "journeys": 48,
+   "journeys": 70,
    "days": [
     "MF",
     "SA"
@@ -111,7 +112,7 @@
    ],
    "name": "Diss > Botesdale > Stanton > Bury St Edmunds",
    "file": "east_anglia-70.csv",
-   "journeys": 39,
+   "journeys": 47,
    "days": [
     "MF",
     "SA"
@@ -151,9 +152,9 @@
     "74",
     "74A"
    ],
-   "name": "Ipswich > Little Stonham > Thwaite > Eye",
+   "name": "Ipswich > Little Stonham > Aspall > Eye",
    "file": "east_anglia-74.csv",
-   "journeys": 30,
+   "journeys": 40,
    "days": [
     "MF",
     "SA"
@@ -168,7 +169,7 @@
    ],
    "name": "Diss > Brome > Eye",
    "file": "east_anglia-75.csv",
-   "journeys": 32,
+   "journeys": 40,
    "days": [
     "MF",
     "SA"
@@ -182,7 +183,7 @@
    ],
    "name": "Harleston > Brockdish > Scole > Diss",
    "file": "east_anglia-81.csv",
-   "journeys": 42,
+   "journeys": 47,
    "days": [
     "MF",
     "SA"
@@ -198,7 +199,7 @@
    ],
    "name": "Norwich City Centre > Upper Tasburgh > Thelveton > Roydon",
    "file": "east_anglia-82.csv",
-   "journeys": 73,
+   "journeys": 83,
    "days": [
     "MF",
     "SA",
@@ -239,7 +240,7 @@
    ],
    "name": "Cambridge > Fen Ditton > Waterbeach > Landbeach",
    "file": "east_anglia-100.csv",
-   "journeys": 146,
+   "journeys": 161,
    "days": [
     "MF",
     "SA",
@@ -398,7 +399,7 @@
    ],
    "name": "Norwich > Norwich City Centre > Norwich City College > Harford",
    "file": "east_anglia-PR2.csv",
-   "journeys": 88,
+   "journeys": 92,
    "days": [
     "MF",
     "SA",
@@ -413,7 +414,7 @@
    ],
    "name": "Postwick > Norwich > Norwich City College > Harford",
    "file": "east_anglia-PR3.csv",
-   "journeys": 113,
+   "journeys": 144,
    "days": [
     "MF",
     "SA",
@@ -428,7 +429,7 @@
    ],
    "name": "Harlow Town Centre > Sumners > Passmores",
    "file": "south_east-1.csv",
-   "journeys": 17,
+   "journeys": 19,
    "days": [
     "MF",
     "SA",
@@ -443,7 +444,7 @@
    ],
    "name": "Harlow > Great Parndon > Passmores",
    "file": "south_east-2.csv",
-   "journeys": 24,
+   "journeys": 25,
    "days": [
     "MF",
     "SA",
@@ -458,8 +459,9 @@
    ],
    "name": "Harlow > Passmores > Great Parndon",
    "file": "south_east-3.csv",
-   "journeys": 2,
+   "journeys": 4,
    "days": [
+    "MF",
     "SA"
    ]
   },
@@ -486,7 +488,7 @@
    ],
    "name": "Harlow Town Centre > Great Parndon > Sumners Farm",
    "file": "south_east-5.csv",
-   "journeys": 106,
+   "journeys": 116,
    "days": [
     "MF",
     "SA",
@@ -517,7 +519,7 @@
    ],
    "name": "Rettendon > Runwell > Wickford",
    "file": "south_east-8.csv",
-   "journeys": 15,
+   "journeys": 16,
    "days": [
     "MF",
     "SA"
@@ -532,7 +534,7 @@
    ],
    "name": "Wickford > Ramsden Heath > Noak Bridge > Basildon",
    "file": "south_east-10.csv",
-   "journeys": 38,
+   "journeys": 40,
    "days": [
     "MF",
     "SA"
@@ -549,7 +551,7 @@
    ],
    "name": "Waltham Cross > Waltham Abbey > Epping > North Weald",
    "file": "south_east-13.csv",
-   "journeys": 84,
+   "journeys": 110,
    "days": [
     "MF",
     "SA"
@@ -577,7 +579,7 @@
    ],
    "name": "Waltham Cross > Nazeing > Staple Tye > Harlow Town Centre",
    "file": "south_east-15.csv",
-   "journeys": 52,
+   "journeys": 61,
    "days": [
     "MF",
     "SA"
@@ -592,7 +594,7 @@
    ],
    "name": "Waltham Cross > Waltham Abbey",
    "file": "south_east-16.csv",
-   "journeys": 60,
+   "journeys": 81,
    "days": [
     "MF",
     "SA",
@@ -608,7 +610,7 @@
    ],
    "name": "North Weald > Ivy Chimneys > Abridge > Loughton",
    "file": "south_east-18.csv",
-   "journeys": 63,
+   "journeys": 72,
    "days": [
     "MF",
     "SA",
@@ -637,7 +639,7 @@
    ],
    "name": "Harlow Town Centre > Potter Street > Epping > Ongar",
    "file": "south_east-20.csv",
-   "journeys": 129,
+   "journeys": 159,
    "days": [
     "MF",
     "SA",
@@ -652,7 +654,7 @@
    ],
    "name": "Harlow Town Centre > Brays Grove > Thornwood Common > Epping",
    "file": "south_east-21.csv",
-   "journeys": 70,
+   "journeys": 88,
    "days": [
     "MF",
     "SA"
@@ -667,7 +669,7 @@
    ],
    "name": "Harlow Town Centre > Potter Street > North Weald > Epping",
    "file": "south_east-22.csv",
-   "journeys": 13,
+   "journeys": 14,
    "days": [
     "MF",
     "SA",
@@ -682,7 +684,7 @@
    ],
    "name": "Harlow Town Centre > Church Langley",
    "file": "south_east-23.csv",
-   "journeys": 96,
+   "journeys": 120,
    "days": [
     "MF",
     "SA",
@@ -697,7 +699,7 @@
    ],
    "name": "Harlow Town Centre > Harlow",
    "file": "south_east-24.csv",
-   "journeys": 40,
+   "journeys": 43,
    "days": [
     "MF",
     "SA"
@@ -713,7 +715,7 @@
    ],
    "name": "Harlow Town Centre > St Margarets > Hoddesdon > Cheshunt",
    "file": "south_east-25.csv",
-   "journeys": 59,
+   "journeys": 69,
    "days": [
     "MF",
     "SA"
@@ -768,7 +770,7 @@
    ],
    "name": "Coopersale > Epping",
    "file": "south_east-30.csv",
-   "journeys": 16,
+   "journeys": 22,
    "days": [
     "MF",
     "SA"
@@ -782,7 +784,7 @@
    ],
    "name": "Coopersale > Ivy Chimneys > Broadley Common > Harlow Town Centre",
    "file": "south_east-31.csv",
-   "journeys": 23,
+   "journeys": 29,
    "days": [
     "MF",
     "SA"
@@ -824,7 +826,7 @@
    ],
    "name": "Bishops Stortford",
    "file": "south_east-34.csv",
-   "journeys": 42,
+   "journeys": 48,
    "days": [
     "MF",
     "SA"
@@ -840,7 +842,7 @@
    ],
    "name": "Bishops Stortford > Hadham Ford > Stanstead Abbotts > Hertford",
    "file": "south_east-35.csv",
-   "journeys": 45,
+   "journeys": 62,
    "days": [
     "MF",
     "SA"
@@ -856,7 +858,7 @@
    ],
    "name": "Bishops Stortford > Little Hadham > Puckeridge > Buntingford",
    "file": "south_east-36.csv",
-   "journeys": 34,
+   "journeys": 47,
    "days": [
     "MF",
     "SA"
@@ -871,7 +873,7 @@
    ],
    "name": "Buntingford > Baldock > Hitchin > Stevenage",
    "file": "south_east-37.csv",
-   "journeys": 26,
+   "journeys": 38,
    "days": [
     "MF",
     "SA"
@@ -886,7 +888,7 @@
    ],
    "name": "Hertford > Sacombe > Benington > Stevenage",
    "file": "south_east-38.csv",
-   "journeys": 33,
+   "journeys": 42,
    "days": [
     "MF",
     "SA"
@@ -913,7 +915,7 @@
    ],
    "name": "Warley > Brentwood",
    "file": "south_east-60.csv",
-   "journeys": 34,
+   "journeys": 42,
    "days": [
     "MF",
     "SA"
@@ -1005,7 +1007,7 @@
    ],
    "name": "Stansted Airport > Great Dunmow > Felsted > Braintree Town Centre",
    "file": "south_east-333.csv",
-   "journeys": 103,
+   "journeys": 113,
    "days": [
     "MF",
     "SA",
@@ -1020,7 +1022,7 @@
    ],
    "name": "Horndon on the Hill > Stanford le Hope > West Tilbury > Grays",
    "file": "south_east-375.csv",
-   "journeys": 22,
+   "journeys": 27,
    "days": [
     "MF",
     "SA"
@@ -1112,7 +1114,7 @@
    ],
    "name": "Hertford > Pinehurst",
    "file": "south_east-H1.csv",
-   "journeys": 24,
+   "journeys": 29,
    "days": [
     "MF",
     "SA"
@@ -1126,7 +1128,7 @@
    ],
    "name": "Hertford",
    "file": "south_east-H2.csv",
-   "journeys": 22,
+   "journeys": 25,
    "days": [
     "MF",
     "SA",
@@ -1141,7 +1143,7 @@
    ],
    "name": "Hertford > Horns Mill",
    "file": "south_east-H3.csv",
-   "journeys": 17,
+   "journeys": 19,
    "days": [
     "MF",
     "SA"
@@ -1155,7 +1157,7 @@
    ],
    "name": "Hertford > Horns Mill",
    "file": "south_east-H4.csv",
-   "journeys": 26,
+   "journeys": 29,
    "days": [
     "MF",
     "SA",
@@ -1183,7 +1185,7 @@
    ],
    "name": "Hertford > Bengeo",
    "file": "south_east-H6.csv",
-   "journeys": 37,
+   "journeys": 49,
    "days": [
     "MF",
     "SA",
@@ -1198,7 +1200,7 @@
    ],
    "name": "Broxbourne > Hoddesdon",
    "file": "south_east-HL1.csv",
-   "journeys": 74,
+   "journeys": 81,
    "days": [
     "MF",
     "SA",
@@ -1213,7 +1215,7 @@
    ],
    "name": "Stevenage > Bedwell",
    "file": "south_east-SB6.csv",
-   "journeys": 32,
+   "journeys": 43,
    "days": [
     "MF",
     "SA"
@@ -1266,7 +1268,7 @@
    ],
    "name": "New Lubbesthorpe > Braunstone",
    "file": "east_midlands-ND.csv",
-   "journeys": 92,
+   "journeys": 110,
    "days": [
     "MF",
     "SA",
@@ -1274,8 +1276,8 @@
    ]
   }
  ],
- "feed_version": "20261127_052724",
- "generated": "2026-12-07",
+ "feed_version": "20261221_052247",
+ "generated": "2026-12-21",
  "term_month": [
   "2027-01-11",
   "2027-02-07"

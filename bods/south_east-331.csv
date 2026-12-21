@@ -1,7 +1,7 @@
 MF
 Great Dunmow > Felsted > Great Notley > Braintree
 Route,NaPTAN,Latitude,Longitude,331
-Codes,,,,
+Codes,,,,SCH
 "Great Dunmow, Helena Romanes School",1500HRSCHOOL,51.882144,0.354681,15:30
 "Great Dunmow, High Street",1500IM180,51.871516,0.363568,15:35
 "Felsted, Church",1500IM172,51.856629,0.432976,15:42
@@ -12,7 +12,7 @@ Codes,,,,
 
 Braintree > Great Notley > Felsted > Great Dunmow
 Route,NaPTAN,Latitude,Longitude,331
-Codes,,,,
+Codes,,,,SCH
 "Braintree, Kings Park Village",1500AA208,51.881477,0.578582,07:40
 "Great Notley, White Court",1500IM827,51.859347,0.533802,07:52
 "Felsted, Evelyn Rd",150024001501,51.849256,0.496875,07:59

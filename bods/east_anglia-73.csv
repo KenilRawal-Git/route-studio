@@ -1,7 +1,7 @@
 MF
 Garboldisham > Bardwell > Hunston > Bury St Edmunds
 Route,NaPTAN,Latitude,Longitude,73,73A,73
-Codes,,,,,,
+Codes,,,,,SCH,
 "Garboldisham, Fox",2900G015,52.395321,0.947638,07:00,07:20,09:30
 "Hopton, Chapel",390050023,52.37466,0.92891,07:05,07:25,09:35
 "Market Weston, Village Hall",390050003,52.36028,0.9151,07:08,07:28,09:38
@@ -27,7 +27,7 @@ Codes,,,,,,
 
 Bury St Edmunds > Badwell Ash > Barningham > Garboldisham
 Route,NaPTAN,Latitude,Longitude,73,73A,73,73
-Codes,,,,,,,
+Codes,,,,,SCH,,
 "Thurston, Community College",390040552,52.25379,0.80938,–,15:35,–,–
 "Ixworth, Village Hall",390050565,52.29739,0.83154,–,15:50,–,–
 "Bardwell, Green",390050082,52.32599,0.84937,–,15:55,–,–

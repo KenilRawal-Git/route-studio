@@ -1,15 +1,15 @@
 MF
 Coopersale > Epping
-Route,NaPTAN,Latitude,Longitude,30,30,30,30
-Codes,,,,,,,
-"Coopersale, Piazza",1500IM906Y,51.704875,0.135594,09:47,11:37,13:37,15:37
-"Epping, St Margaret's Hospital",1500IM352,51.705011,0.122632,09:50,11:40,13:40,15:40
+Route,NaPTAN,Latitude,Longitude,30,30,30,30,30,30,30,30
+Codes,,,,,SH,,SH,,SH,,SH
+"Coopersale, Piazza",1500IM906Y,51.704875,0.135594,09:47,10:35,11:37,12:35,13:37,15:35,15:37,17:35
+"Epping, St Margaret's Hospital",1500IM352,51.705011,0.122632,09:50,10:38,11:40,12:38,13:40,15:38,15:40,17:38
 
 Epping > Coopersale
-Route,NaPTAN,Latitude,Longitude,30,30,30,30
-Codes,,,,,,,
-"Epping, St Margaret's Hospital",1500IM352,51.705011,0.122632,09:55,11:55,13:55,15:55
-"Coopersale, Piazza",1500IM906,51.704909,0.135712,09:58,11:58,13:58,15:58
+Route,NaPTAN,Latitude,Longitude,30,30,30,30,30,30
+Codes,,,,SH,,SH,,,
+"Epping, St Margaret's Hospital",1500IM352,51.705011,0.122632,08:55,09:55,10:55,11:55,13:55,15:55
+"Coopersale, Piazza",1500IM906,51.704909,0.135712,08:58,09:58,10:58,11:58,13:58,15:58
 
 
 SA

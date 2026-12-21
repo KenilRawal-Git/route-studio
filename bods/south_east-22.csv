@@ -1,15 +1,15 @@
 MF
 Harlow Town Centre > Potter Street > North Weald > Epping
-Route,NaPTAN,Latitude,Longitude,22,22,22,22,22B,22B
-Codes,,,,,,,,,
-"Harlow Town Centre, Temp Bus Station",15003503100A,51.77216,0.093965,06:20,07:10,18:20,–,20:30,23:45
-"Tye Green, Church Leys",1500WSTFLD1,51.763227,0.112754,06:26,07:16,18:26,–,20:34,23:49
-"Potter Street, The Red Lion",1500POTERST3,51.757655,0.132969,06:32,07:22,18:34,–,20:40,23:55
-"Hastingwood, Garden Centre",1500DGK196,51.741822,0.13977,06:36,07:26,18:41,19:31,20:45,–
-"North Weald, The Talbot",1500IM350,51.723352,0.180772,06:42,07:32,18:47,19:37,–,–
-"North Weald, The Kings Head",1500IM351,51.713608,0.164003,06:45,07:35,18:50,19:40,–,–
-"Epping, Church",1500IM353B,51.698868,0.111216,06:56,07:49,19:02,19:52,–,–
-"Epping, Railway Station",1500IM354,51.693706,0.113711,06:58,07:52,19:04,19:54,–,–
+Route,NaPTAN,Latitude,Longitude,22,22,22B,22,22,22B,22B
+Codes,,,,,,SH,,,,
+"Harlow Town Centre, Temp Bus Station",15003503100A,51.77216,0.093965,06:20,07:10,18:15,18:20,–,20:30,23:45
+"Tye Green, Church Leys",1500WSTFLD1,51.763227,0.112754,06:26,07:16,18:19,18:26,–,20:34,23:49
+"Potter Street, The Red Lion",1500POTERST3,51.757655,0.132969,06:32,07:22,18:25,18:34,–,20:40,23:55
+"Hastingwood, Garden Centre",1500DGK196,51.741822,0.13977,06:36,07:26,–,18:41,19:31,20:45,–
+"North Weald, The Talbot",1500IM350,51.723352,0.180772,06:42,07:32,–,18:47,19:37,–,–
+"North Weald, The Kings Head",1500IM351,51.713608,0.164003,06:45,07:35,–,18:50,19:40,–,–
+"Epping, Church",1500IM353B,51.698868,0.111216,06:56,07:49,–,19:02,19:52,–,–
+"Epping, Railway Station",1500IM354,51.693706,0.113711,06:58,07:52,–,19:04,19:54,–,–
 
 Epping > Hastingwood > Tye Green > Harlow Town Centre
 Route,NaPTAN,Latitude,Longitude,22,22
