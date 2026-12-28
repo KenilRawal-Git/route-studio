@@ -1,7 +1,7 @@
 MF
 Waltham Cross > Waltham Abbey
 Route,NaPTAN,Latitude,Longitude,14,14
-Codes,,,,,
+Codes,,,,SCH,SCH
 "Waltham Cross, Bus Station",210021703430,51.685514,-0.031125,07:50,20:25
 "Waltham Abbey, Highbridge Rdbt",150022013002,51.687491,-0.006516,07:57,20:31
 "Waltham Abbey, Quaker Lane",150022013005,51.686155,-0.001468,07:59,20:33
@@ -11,7 +11,7 @@ Codes,,,,,
 
 Waltham Abbey > Waltham Cross
 Route,NaPTAN,Latitude,Longitude,14,14
-Codes,,,,,
+Codes,,,,SCH,SCH
 "Waltham Abbey, Princesfield Rd",1500IM397,51.688943,0.031497,15:22,20:40
 "Waltham Abbey, Paternoster House",150022020003,51.690921,0.02166,15:23,20:41
 "Waltham Abbey, Parklands",1500IM391,51.690437,0.002656,15:25,20:42

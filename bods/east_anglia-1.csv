@@ -1,7 +1,7 @@
 MF
 Norwich City Centre > Newton Flotman > Aslacton > Diss
 Route,NaPTAN,Latitude,Longitude,1,1,1A,1,1,1
-Codes,,,,SH,,,,SH,
+Codes,,,,SH,SCH,,,SH,SCH
 "Norwich City Centre, Castle Meadow",2900N12119,52.62871,1.295365,–,08:20,–,–,–,16:15
 "Norwich City Centre, Bus Station",2900N12912,52.624078,1.29311,08:25,08:25,11:10,13:20,16:20,16:20
 "Norwich City Centre, St Stephens Street",2900N12104,52.625417,1.292841,08:27,08:27,11:13,13:22,16:23,16:23
@@ -29,7 +29,7 @@ Codes,,,,SH,,,,SH,
 
 Diss > Aslacton > Newton Flotman > Norwich City Centre
 Route,NaPTAN,Latitude,Longitude,1,1,1,1,1A,1A
-Codes,,,,SH,,,,SH,SCH
+Codes,,,,SH,SCH,,,SH,SCH
 "Diss, Bus Station",2900D1639,52.373947,1.106114,–,–,–,–,14:35,14:35
 "Diss, Rail Station",2900D16301,52.373241,1.12336,06:55,06:55,09:45,–,14:42,14:42
 "Tivetshall St Mary, Tinker's Lane",2900T262,52.426701,1.199538,–,–,–,–,14:51,14:51

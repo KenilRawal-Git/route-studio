@@ -1,7 +1,7 @@
 MF
 Broxbourne > Nazeing > Staple Tye > Harlow Town Centre
 Route,NaPTAN,Latitude,Longitude,32A,32,32
-Codes,,,,,,
+Codes,,,,SCH,SCH,SCH
 "Broxbourne, Broxbourne Railway Station",210021701320,51.746556,-0.011493,–,17:58,20:28
 "Hoddesdon, John Warner School",210021785010,51.774364,-0.003212,15:20,–,–
 "Hoddesdon, Clock Tower",210021702500,51.762039,-0.011422,15:26,–,–
@@ -16,7 +16,7 @@ Codes,,,,,,
 
 Harlow Town Centre > Broadley Common > Nazeing > Broxbourne
 Route,NaPTAN,Latitude,Longitude,32,32,32A
-Codes,,,,,,SCH
+Codes,,,,SCH,SCH,SCH
 "Harlow Town Centre, Temp Bus Station",15003503100B,51.772201,0.09417,05:55,07:00,–
 "Staple Tye, BP Garage",1500IM1222,51.753411,0.088375,05:59,07:07,–
 "Harlow Town Centre, Temp Bus Station",15003503100G,51.772216,0.093867,–,–,07:35

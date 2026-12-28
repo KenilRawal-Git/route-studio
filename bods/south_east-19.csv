@@ -1,7 +1,7 @@
 MF
 North Weald > Theydon Bois > Stanford Rivers > High Ongar
 Route,NaPTAN,Latitude,Longitude,19,19,19,19A
-Codes,,,,,,,
+Codes,,,,SCH,SCH,SCH,SCH
 "North Weald, The Talbot",1500IM350,51.723352,0.180772,08:45,10:45,12:45,14:45
 "North Weald, The Kings Head",1500IM351,51.713608,0.164003,08:48,10:48,12:48,14:48
 "Epping, St Margaret's Hospital",1500IM352,51.705011,0.122632,08:53,10:53,12:53,14:53
@@ -19,7 +19,7 @@ Codes,,,,,,,
 
 High Ongar > Stanford Rivers > Theydon Bois > North Weald
 Route,NaPTAN,Latitude,Longitude,19A,19,19,19
-Codes,,,,,,,
+Codes,,,,SCH,SCH,SCH,SCH
 "High Ongar, Church",1500IM701,51.710547,0.264389,07:35,09:42,11:42,13:42
 "Ongar, Four Wantz",1500IM349B,51.711333,0.24545,07:39,09:45,11:45,13:45
 "Ongar, Two Brewers",1500IM1037,51.700869,0.24292,07:43,09:50,11:50,13:50

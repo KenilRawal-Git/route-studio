@@ -1,7 +1,7 @@
 MF
 Ipswich > Little Stonham > Aspall > Eye
 Route,NaPTAN,Latitude,Longitude,74A,74,74A,74A,74,74A,74A,74,74,74A,74A,74,74A,74
-Codes,,,,,,SH,,,,SH,SH,,SH,,SH,,
+Codes,,,,SCH,SCH,SH,SCH,,SCH,SH,SH,SCH,SH,SCH,SH,SCH,SCH
 "Chantry, Suffolk One",390031055,52.04453,1.10675,–,–,–,–,–,–,–,–,–,–,16:20,–,–,–
 "Ipswich, Railway Station",390030165,52.05058,1.14513,–,07:40,–,–,–,–,–,–,–,–,16:35,–,17:35,18:35
 "Ipswich, Old Cattle Market Bus Station",390030248,52.05542,1.15469,–,07:45,09:15,09:15,11:15,13:15,13:15,15:15,–,–,16:40,17:15,17:40,18:40
@@ -31,7 +31,7 @@ Codes,,,,,,SH,,,,SH,SH,,SH,,SH,,
 
 Eye > Thwaite > Little Stonham > Ipswich
 Route,NaPTAN,Latitude,Longitude,74,74A,74A,74,74,74A,74A,74,74A,74A,74,74,74A,74A
-Codes,,,,,SH,,,SH,SH,,,,SH,,SH,,
+Codes,,,,SCH,SH,SCH,SCH,SH,SH,SCH,,SCH,SH,SCH,SH,SCH,SCH
 "Eye, Town Hall",390040133,52.32158,1.146,06:15,06:55,07:15,07:45,07:55,09:55,09:55,11:55,13:55,13:55,15:35,15:55,17:05,18:35
 "Occold, The Green",390040161,52.2926,1.16067,06:20,07:00,07:20,07:50,08:00,10:00,10:00,12:00,14:00,14:00,15:40,16:00,17:10,18:40
 "Thorndon, Black Horse",390040170,52.2846,1.13275,06:27,07:07,07:27,07:57,08:07,10:07,10:07,12:07,14:07,14:07,15:47,16:07,17:17,18:47

@@ -1,7 +1,7 @@
 MF
 Hoddesdon > Gilston > Spellbrook > Bishops Stortford
 Route,NaPTAN,Latitude,Longitude,33,33,33,33,33A,33A
-Codes,,,,,,,,,
+Codes,,,,SCH,SCH,SCH,SCH,SCH,SCH
 "Harlow Town Centre, Temp Bus Station",15003503100F,51.772248,0.094057,–,–,–,–,17:45,18:45
 "Harlow, Town Railway Station",150035027003,51.780768,0.094871,–,–,–,–,17:50,18:50
 "Hoddesdon, Sainsbury's",210021702530,51.760945,-0.008905,07:35,10:35,12:35,14:35,–,–
@@ -17,7 +17,7 @@ Codes,,,,,,,,,
 
 Bishops Stortford > Sawbridgeworth > Stanstead Abbotts > Hoddesdon
 Route,NaPTAN,Latitude,Longitude,33A,33A,33,33,33,33
-Codes,,,,,,,,,
+Codes,,,,SCH,SCH,SCH,SCH,SCH,SCH
 "Bishops Stortford, Interchange",210021307430,51.867132,0.16432,06:15,07:15,09:45,11:45,13:45,15:35
 "Bishops Stortford, Holy Trinity Church",210021307500,51.867295,0.160812,06:17,07:17,09:47,11:47,13:47,15:37
 "Thorley Park, High School",210021303010,51.84739,0.154734,06:24,07:24,09:54,11:54,13:54,15:44

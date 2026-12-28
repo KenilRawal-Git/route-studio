@@ -1,7 +1,7 @@
 MF
 Ongar > Willingale > Writtle > Chelmsford City Centre
 Route,NaPTAN,Latitude,Longitude,46,46
-Codes,,,,,
+Codes,,,,SCH,SCH
 "Ongar, Two Brewers",1500IM1037B,51.700837,0.24273,18:25,20:25
 "Ongar, Four Wantz",1500IM349,51.711916,0.245102,18:30,20:30
 "Fyfield, The Queens Head",1500IM2384,51.739125,0.272813,18:34,20:34
@@ -12,7 +12,7 @@ Codes,,,,,
 
 Chelmsford City Centre > Roxwell > Fyfield > Ongar
 Route,NaPTAN,Latitude,Longitude,46,46
-Codes,,,,,
+Codes,,,,SCH,SCH
 "Chelmsford City Centre, Bus Station",1500CHBS6,51.736406,0.467328,19:15,21:15
 "Chelmsford City Centre, H & M",15003406204,51.732523,0.473229,19:18,21:18
 "Writtle, Agricultural College",1500ADD020,51.735975,0.428878,19:28,21:28

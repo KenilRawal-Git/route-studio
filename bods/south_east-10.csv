@@ -1,7 +1,7 @@
 MF
 Wickford > Ramsden Heath > Noak Bridge > Basildon
 Route,NaPTAN,Latitude,Longitude,10,10,10A,10,10,10A,10,10,10A,10,10,10,10,10,10
-Codes,,,,,SH,,,,,,,,,,,,,SH
+Codes,,,,SCH,SH,SCH,,,SCH,,,SCH,,,,,SCH,SH
 "Wickford, Railway Station",1500IM452,51.615357,0.519897,07:55,08:05,09:00,09:37,10:00,11:00,11:37,12:00,13:00,13:37,14:00,15:37,16:00,17:37,17:40
 "Wickford, Westfield Close",15001000906,51.614907,0.537034,–,–,–,09:42,–,–,11:42,–,–,13:42,–,15:42,–,–,–
 "Wickford, Beauchamps School",1500IM446,51.61275,0.539441,–,–,–,09:45,–,–,11:45,–,–,13:45,–,15:45,–,–,–
@@ -21,7 +21,7 @@ Codes,,,,,SH,,,,,,,,,,,,,SH
 
 Basildon > Crays Hill > Brock Hill > Wickford
 Route,NaPTAN,Latitude,Longitude,10,10A,10,10A,10,10A,10,10,10
-Codes,,,,,,,,,,,,
+Codes,,,,,SCH,,SCH,,SCH,,,
 "Billericay, Boots",1500BILRCY3,51.625511,0.417699,–,10:02,–,12:02,–,14:02,–,–,–
 "Billericay, Sun Corner",1500IM968,51.623699,0.416143,–,10:04,–,12:04,–,14:04,–,–,–
 "Billericay, Railway Station",150007004010,51.629128,0.41805,–,10:07,–,12:07,–,14:07,–,–,–

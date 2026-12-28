@@ -1,7 +1,7 @@
 MF
 Bishops Stortford > Little Hadham > Puckeridge > Buntingford
 Route,NaPTAN,Latitude,Longitude,36,36,36,36,36,36B,36,36,36B,36,36,36A,36,36,36B,36
-Codes,,,,,SH,,,SH,,,SH,,,SH,,SH,,SH,
+Codes,,,,,SH,SCH,SCH,SH,SCH,SCH,SH,SCH,SCH,SH,SCH,SH,SCH,SH,SCH
 "Parsonage Estate, Birchwood High School",210021305520,51.873707,0.183188,–,–,–,–,–,–,–,–,–,–,–,15:25,–,–,–,–
 "Hockerill, The Nags Head PH",210021305550,51.868637,0.177771,–,–,–,–,–,–,–,–,–,–,–,15:30,–,–,–,–
 "Bishops Stortford, Interchange",210021307430,51.867132,0.16432,06:45,08:45,08:50,10:40,10:45,11:40,12:40,12:45,13:40,14:40,14:45,15:40,16:45,17:40,18:45,19:10
@@ -24,7 +24,7 @@ Codes,,,,,SH,,,SH,,,SH,,,SH,,SH,,SH,
 
 Buntingford > Puckeridge > Little Hadham > Bishops Stortford
 Route,NaPTAN,Latitude,Longitude,36A,36,36A,36,36,36,36,36,36,36,36,36,36,36,36,36,36
-Codes,,,,,SH,,SH,,,SH,,,SH,,SH,,SH,,SH,
+Codes,,,,SCH,SH,SCH,SH,SCH,SCH,SH,SCH,SCH,SH,SCH,SH,SCH,SH,SCH,SH,SCH
 "Buntingford, Greenways",210021309820,51.947088,-0.027881,07:05,08:00,08:50,–,–,–,–,–,–,–,–,–,–,–,–,–,–
 "Buntingford, The Crown Inn",210021309840,51.94588,-0.018069,07:07,08:02,08:52,10:07,10:17,–,12:07,12:17,–,14:07,14:17,16:07,16:27,18:07,18:27,19:57,20:07
 "Westmill, Westmill Turn",210021309940,51.926194,-0.002501,–,08:05,–,10:10,10:20,–,12:10,12:20,–,14:10,14:20,16:10,16:30,18:10,18:30,20:00,20:10

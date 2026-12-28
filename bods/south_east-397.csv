@@ -1,7 +1,7 @@
 MF
 Debden > Buckhurst Hill > Chingford Mount > Highams Park
 Route,NaPTAN,Latitude,Longitude,397A
-Codes,,,,
+Codes,,,,SCH
 "Debden, The Broadway",1500IM1055,51.646932,0.082205,20:15
 "Loughton, Loughton Library",1500IM2417,51.649254,0.059168,20:20
 "Loughton, Loughton Station",150042015006,51.642145,0.054843,20:23
@@ -12,7 +12,7 @@ Codes,,,,
 
 Highams Park > Chingford > Loughton > Debden
 Route,NaPTAN,Latitude,Longitude,397A
-Codes,,,,
+Codes,,,,SCH
 "Highams Park, Salisbury Hall Sainsbury's",490011866N2,51.60324,-0.02007,21:15
 "Chingford Mount, Chingford Mount",490005180E,51.61732,-0.01761,21:21
 "Chingford, Chingford Station",490001063F,51.63374,0.0101,21:34

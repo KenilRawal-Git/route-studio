@@ -429,7 +429,7 @@
    ],
    "name": "Harlow Town Centre > Sumners > Passmores",
    "file": "south_east-1.csv",
-   "journeys": 19,
+   "journeys": 21,
    "days": [
     "MF",
     "SA",
@@ -473,7 +473,7 @@
    ],
    "name": "Harlow > Bush Fair",
    "file": "south_east-4.csv",
-   "journeys": 16,
+   "journeys": 17,
    "days": [
     "MF",
     "SA",
@@ -579,7 +579,7 @@
    ],
    "name": "Waltham Cross > Nazeing > Staple Tye > Harlow Town Centre",
    "file": "south_east-15.csv",
-   "journeys": 61,
+   "journeys": 62,
    "days": [
     "MF",
     "SA"
@@ -684,7 +684,7 @@
    ],
    "name": "Harlow Town Centre > Church Langley",
    "file": "south_east-23.csv",
-   "journeys": 120,
+   "journeys": 121,
    "days": [
     "MF",
     "SA",
@@ -1276,8 +1276,8 @@
    ]
   }
  ],
- "feed_version": "20261221_052247",
- "generated": "2026-12-21",
+ "feed_version": "20261228_050315",
+ "generated": "2026-12-28",
  "term_month": [
   "2027-01-11",
   "2027-02-07"

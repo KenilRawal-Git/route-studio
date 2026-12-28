@@ -1,7 +1,7 @@
 MF
 Hertford > Sacombe > Benington > Stevenage
 Route,NaPTAN,Latitude,Longitude,38,38A,38,38,38A,38,38A,38,38,38,38,38
-Codes,,,,,SH,SH,,,,,,SH,SH,,
+Codes,,,,SCH,SH,SH,,,,,SCH,SH,SH,SCH,SCH
 "Hertford, County Hall",210021301820,51.790309,-0.080534,–,–,–,–,–,–,–,15:35,–,–,–,–
 "Hertford, Bus Station",210021302000,51.79798,-0.076714,06:55,–,07:25,09:25,10:25,12:25,14:25,15:45,15:55,17:25,17:45,18:45
 "Ware, Hertford Regional College",210021302380,51.808372,-0.030345,07:02,–,07:32,09:32,10:32,12:32,14:32,15:55,16:02,17:32,17:52,18:52
@@ -21,7 +21,7 @@ Codes,,,,,SH,SH,,,,,,SH,SH,,
 
 Stevenage > Benington > Sacombe > Hertford
 Route,NaPTAN,Latitude,Longitude,38,38,38,38,38A,38,38A,38A,38,38,38,38,38,38A
-Codes,,,,,,SH,,,,,SH,,SH,,SH,,SH
+Codes,,,,SCH,SCH,SH,,,,SCH,SH,SCH,SH,SCH,SH,SCH,SH
 "Stevenage, Bus Station",210021200002,51.900992,-0.20468,–,–,–,–,11:20,–,14:20,14:50,–,–,–,–,–,18:50
 "Aston, Rose and Crown PH",210021300010,51.888524,-0.149768,–,–,–,–,11:35,–,14:35,15:05,–,–,–,–,–,19:00
 "Watton-at-Stone, The Bull PH",210021300060,51.857021,-0.110501,–,–,–,–,11:44,–,14:44,15:14,–,–,–,–,–,19:09

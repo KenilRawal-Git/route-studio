@@ -1,7 +1,7 @@
 MF
 Coopersale > Ivy Chimneys > Broadley Common > Harlow Town Centre
 Route,NaPTAN,Latitude,Longitude,31,31,31,31,31,31,31,31,31,31,31
-Codes,,,,,,SH,,SH,,SH,,,,
+Codes,,,,SCH,SCH,SH,SCH,SH,SCH,SH,SCH,,SCH,SCH
 "Coopersale, Piazza",1500IM906,51.704909,0.135712,07:45,–,09:00,10:00,11:00,12:00,14:00,14:00,16:00,18:10,19:45
 "Fiddlers Hamlet, The Merry Fiddlers",1500FIDDLERS,51.688902,0.130791,07:49,–,09:04,10:04,11:04,12:04,14:04,14:04,16:04,18:14,19:49
 "Epping, Woodlands",150021005004,51.695298,0.114205,07:53,–,09:08,10:08,11:08,12:08,14:08,14:08,16:08,18:18,19:53
@@ -16,7 +16,7 @@ Codes,,,,,,SH,,SH,,SH,,,,
 
 Harlow Town Centre > Broadley Common > Ivy Chimneys > Coopersale
 Route,NaPTAN,Latitude,Longitude,31,31,31,31,31,31,31,31,31,31
-Codes,,,,,,SH,,SH,,,SH,,
+Codes,,,,SCH,SCH,SH,SCH,SH,SCH,,SH,SCH,SCH
 "Harlow Town Centre, Temp Bus Station",15003503100G,51.772216,0.093867,06:50,09:00,09:50,10:50,11:50,12:50,14:50,16:50,17:20,18:55
 "Roydon, Telephone Exchange",150035024001,51.7694,0.039196,06:58,09:08,09:58,10:58,11:58,12:58,14:58,16:58,17:28,19:03
 "Tylers Cross, Tylers Cross",1500350240Y6,51.749999,0.057489,07:03,09:13,10:03,11:03,12:03,13:03,15:03,17:03,17:33,19:08

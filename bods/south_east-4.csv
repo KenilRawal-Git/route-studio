@@ -1,14 +1,14 @@
 MF
 Harlow > Bush Fair
-Route,NaPTAN,Latitude,Longitude,4,4
-Codes,,,,,
-"Harlow, Town Railway Station",150035027003,51.780768,0.094871,–,21:30
-"Harlow Town Centre, Temp Bus Station",15003503100A,51.77216,0.093965,20:37,21:37
-"Bush Fair, Bush Fair Centre",1500IM1412B,51.757278,0.11152,20:44,21:44
-"Latton Bush, Rundells Flats",1500IM1413,51.749702,0.116237,20:47,21:47
-"Bush Fair, Bush Fair Centre",1500IM1412,51.756605,0.111952,20:54,21:54
-"Harlow Town Centre, Temp Bus Station",15003503100H,51.772174,0.093676,21:02,22:02
-"Harlow, Town Railway Station",150035027003,51.780768,0.094871,21:07,22:07
+Route,NaPTAN,Latitude,Longitude,4,4,4
+Codes,,,,,,SH
+"Harlow, Town Railway Station",150035027003,51.780768,0.094871,–,21:30,22:30
+"Harlow Town Centre, Temp Bus Station",15003503100A,51.77216,0.093965,20:37,21:37,22:37
+"Bush Fair, Bush Fair Centre",1500IM1412B,51.757278,0.11152,20:44,21:44,22:44
+"Latton Bush, Rundells Flats",1500IM1413,51.749702,0.116237,20:47,21:47,22:47
+"Bush Fair, Bush Fair Centre",1500IM1412,51.756605,0.111952,20:54,21:54,22:54
+"Harlow Town Centre, Temp Bus Station",15003503100H,51.772174,0.093676,21:02,22:02,23:02
+"Harlow, Town Railway Station",150035027003,51.780768,0.094871,21:07,22:07,23:07
 
 
 SA
